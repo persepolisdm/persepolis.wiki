@@ -1,0 +1,1 @@
+Working on [FreeBSD](https://freebsd.org) is going on and we'll adding the installation guide soon.
