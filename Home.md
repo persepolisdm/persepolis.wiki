@@ -21,7 +21,7 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 
 ***
 ##FAQ
-* [How to use tor and SOCKS proxy with Persepolis]
+* [How to use tor and SOCKS proxy with Persepolis](https://github.com/persepolisdm/persepolis/wiki/Privoxy.md) 
 
 
 ***
