@@ -5,13 +5,15 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 
 ### Installation:
 
-* [Debian And Ubuntu](https://github.com/persepolisdm/persepolis/wiki/Debian-And-Ubuntu-Installer)
+* [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](https://github.com/persepolisdm/persepolis/wiki/Ubuntu-installation-instruction)
 * [Arch Linux](https://github.com/persepolisdm/persepolis/wiki/Arch-Linux-Installer)
 * [Fedora](https://github.com/persepolisdm/persepolis/wiki/Fedora-Installer)
 * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
+* [Other Linux distributions](https://github.com/persepolisdm/persepolis/wiki/other_linux_distributions)
 * [Mac OS](https://github.com/persepolisdm/persepolis/wiki/MacOS-Installer)
 * [FreeBSD](https://github.com/persepolisdm/persepolis/wiki/FreeBSD-Support)
 
+* [Installing from source](https://github.com/persepolisdm/persepolis/wiki/git_installation_instruction)
 ***
 
 ##Plugins:
