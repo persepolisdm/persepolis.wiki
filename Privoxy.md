@@ -31,6 +31,13 @@ open privoxy configuration file with an text editor(Root access needed)! for exa
 
 assume that you are using Tor and port and ip is 127.0.0.1 and 9050 , add this lines at the end of privoxy config file.
 
+forward-socks5 / 127.0.0.1:9150  .
+forward-socks4a / 127.0.0.1:9150 .
+forward-socks5t             /     127.0.0.1:9150 .
+forward         192.168.*.*/     .
+forward            10.*.*.*/     .
+forward           127.*.*.*/     .
+forward           localhost/     .
 
 
 Now start Privoxy! for systemd (newer linux base os like arch and Fedora and ubuntu latest versions) use this code
