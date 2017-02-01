@@ -5,8 +5,9 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 
 ### Installation:
 
-* [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](https://github.com/persepolisdm/persepolis/wiki/Ubuntu-installation-instruction)
 * [Arch Linux](https://github.com/persepolisdm/persepolis/wiki/Arch-Linux-Installer)
+* [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](https://github.com/persepolisdm/persepolis/wiki/Ubuntu-installation-instruction)
+* [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](https://github.com/persepolisdm/persepolis/wiki/debian-installation-instruction)
 * [Fedora](https://github.com/persepolisdm/persepolis/wiki/Fedora-Installer)
 * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
 * [Other Linux distributions](https://github.com/persepolisdm/persepolis/wiki/other_linux_distributions)
