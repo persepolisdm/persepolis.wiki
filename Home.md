@@ -20,7 +20,11 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 * [Persepolis Plugin For Google Chrome](https://github.com/Alirezaies/persepolis/wiki/Chrome-Extension)
 
 ***
+##FAQ
+* [How to use tor and SOCKS proxy with Persepolis]
 
+
+***
 ##The Team:
 * [Alireza Amirsamimi](https://github.com/alireza-amirsamimi)
  * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
