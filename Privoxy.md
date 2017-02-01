@@ -6,14 +6,21 @@ for this reason we suggest Privoxy.
 ###First install Privoxy
 in ArchLinux:
 
-    $ sudo pacman -S privoxy
+```
+    sudo pacman -S privoxy
+```
 
 in Ubuntu Mint Debian :
-    $ sudo apt-get install privoxy
+
+```
+    sudo apt-get install privoxy
+```
 
 in Fedora:
 
-    $ sudo dnf install privoxy
+```
+    sudo dnf install privoxy
+```
 
 You can find your os specific installation command easily . Just Google it!
 
