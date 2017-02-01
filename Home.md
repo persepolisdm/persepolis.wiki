@@ -16,8 +16,8 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 
 ##Plugins:
 
-* [Flashgot Plugin For Firefox](https://github.com/persepolisdm/persepolis/wiki/Firefox-Flashgot-Plugin)
-* [Persepolis Plugin For Google Chrome](https://github.com/persepolisdm/persepolis/wiki/Chrome-Extension)
+* [Integrate into Firefox](https://github.com/persepolisdm/persepolis/wiki/Firefox-Flashgot-Plugin)
+* [Integrate into Google Chrome and Chromium](https://github.com/persepolisdm/persepolis/wiki/Chrome-Extension)
 
 ***
 ##FAQ
