@@ -1,5 +1,5 @@
-SOCKS proxy(like tor) can not be used for aria2 and persepolis and you must convert it to http proxy .
-for this reason we suggest to use Privoxy.
+SOCKS proxies (for example Tor and Tor Browser) can not be used for aria2 and persepolis . you must convert them to http proxy .
+for this reason we suggest Privoxy.
 
 ##In Linux
 
@@ -15,7 +15,7 @@ in Fedora:
 
     $ sudo dnf install privoxy
 
-You can find your os specific installation command easily . Just Google it! 
+You can find your os specific installation command easily . Just Google it!
 
 Next step! find your SOCKS proxy ip and port .
 
@@ -24,12 +24,13 @@ Next step! find your SOCKS proxy ip and port .
 + For Tor Browser ip : 127.0.0.1 , port : 9150
 
 Now we must configure privoxy!
-open privoxy configuration file with an text editor(Root access needed)! for example for vim , you must use this command.
+open privoxy configuration file with an text editor(Root access needed)! for example for vim text editor , you must use this command.
 
     $ sudo vim /etc/privoxy/config
 
 
 assume that you are using Tor and port and ip is 127.0.0.1 and 9050 , add this lines at the end of privoxy config file.
+if you use another SOCKS proxies change port and ip numbers. 
 
 ```
 forward-socks5 / 127.0.0.1:9050  .
@@ -49,6 +50,6 @@ for init system(older linux base os) use this code
     
     $ sudo service privoxy restart
 
-now you can use "ip : 127.0.0.1  port : 8118" instead of "ip : 127.0.0.1 and port : 9050" in persepolis!
+now you can use "ip : 127.0.0.1 ,  port : 8118" instead of "ip : 127.0.0.1 , port : 9050" in persepolis!
 enjoy!
 
