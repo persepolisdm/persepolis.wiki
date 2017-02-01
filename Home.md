@@ -5,19 +5,19 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 
 ### Installation:
 
-* [Debian And Ubuntu](https://github.com/Alirezaies/persepolis/wiki/Debian-And-Ubuntu-Installer)
-* [Arch Linux](https://github.com/Alirezaies/persepolis/wiki/Arch-Linux-Installer)
-* [Fedora](https://github.com/Alirezaies/persepolis/wiki/Fedora-Installer)
+* [Debian And Ubuntu](https://github.com/persepolisdm/persepolis/wiki/Debian-And-Ubuntu-Installer)
+* [Arch Linux](https://github.com/persepolisdm/persepolis/wiki/Arch-Linux-Installer)
+* [Fedora](https://github.com/persepolisdm/persepolis/wiki/Fedora-Installer)
 * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
-* [Mac OS](https://github.com/Alirezaies/persepolis/wiki/MacOS-Installer)
-* [FreeBSD](https://github.com/Alirezaies/persepolis/wiki/FreeBSD-Support)
+* [Mac OS](https://github.com/persepolisdm/persepolis/wiki/MacOS-Installer)
+* [FreeBSD](https://github.com/persepolisdm/persepolis/wiki/FreeBSD-Support)
 
 ***
 
 ##Plugins:
 
-* [Flashgot Plugin For Firefox](https://github.com/Alirezaies/persepolis/wiki/Firefox-Flashgot-Plugin)
-* [Persepolis Plugin For Google Chrome](https://github.com/Alirezaies/persepolis/wiki/Chrome-Extension)
+* [Flashgot Plugin For Firefox](https://github.com/persepolisdm/persepolis/wiki/Firefox-Flashgot-Plugin)
+* [Persepolis Plugin For Google Chrome](https://github.com/persepolisdm/persepolis/wiki/Chrome-Extension)
 
 ***
 ##FAQ
