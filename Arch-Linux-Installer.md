@@ -1,11 +1,13 @@
-* Installing Persepolis on Arch Linux:
- * Install the latest release from [AUR](https://aur.archlinux.org/packages/persepolis)
- * Installing with the latest changes on githuib by [AUR](https://aur.archlinux.org/packages/persepolis-git)
+# Installing Persepolis on [Arch Linux](https://www.archlinux.org/)
+Following packages for Persepolis are available in [AUR](https://aur.archlinux.org/):
+* [persepolis](https://aur.archlinux.org/packages/persepolis) for the latest release. 
+* [persepolis-git](https://aur.archlinux.org/packages/persepolis-git) for the latest changes on GitHub.
 
-For installing the latest release from `AUR` use this command:
+Use you favourite [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers) for installing them.  
+For example to install the latest release:
 
-    yaourt -S persepolis
+    $ pacaur -S persepolis
 
-And for installing the latest changes with `Github` by `AUR`:
+Or may be you want latest developers changes from GitHub:
 
-    yaourt -S persepolis-git
+    $ pacaur -S persepolis-git

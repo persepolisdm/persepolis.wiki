@@ -2,33 +2,31 @@ Welcome to the Persepolis wiki!
 
 Here you'll get documentation and helps for [Persepolis Download Manager](https://githuib.com/persepolisdm/persepolis)
 
+# Installation
+* GNU/Linux
+ * [Arch Linux](Arch-Linux-Installer)
+ * [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](Ubuntu-installation-instruction)
+ * [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian_installation_instruction)
+ * [Fedora](Fedora-Installer)
+ * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
+ * [Other Linux distributions](other_linux_distributions)
 
-### Installation:
+* BSD
+ * [FreeBSD](FreeBSD-Support)
 
-* [Arch Linux](https://github.com/persepolisdm/persepolis/wiki/Arch-Linux-Installer)
-* [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](https://github.com/persepolisdm/persepolis/wiki/Ubuntu-installation-instruction)
-* [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](https://github.com/persepolisdm/persepolis/wiki/debian_installation_instruction)
-* [Fedora](https://github.com/persepolisdm/persepolis/wiki/Fedora-Installer)
-* [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
-* [Other Linux distributions](https://github.com/persepolisdm/persepolis/wiki/other_linux_distributions)
-* [Mac OS](https://github.com/persepolisdm/persepolis/wiki/MacOS-Installer)
-* [FreeBSD](https://github.com/persepolisdm/persepolis/wiki/FreeBSD-Support)
+* Mac OS
+ * [Mac OS](MacOS-Installer)
 
-* [Installing from source](https://github.com/persepolisdm/persepolis/wiki/git_installation_instruction)
-***
+* [Installing from source](git_installation_instruction)
 
-##Plugins:
+#Plugins
+* [Firefox Integration](Firefox-Flashgot-Plugin)
+* [Google Chrome and Chromium Integration](Chrome-Extension)
 
-* [Integrate into Firefox](https://github.com/persepolisdm/persepolis/wiki/Firefox-Flashgot-Plugin)
-* [Integrate into Google Chrome and Chromium](https://github.com/persepolisdm/persepolis/wiki/Chrome-Extension)
+#FAQ
+* [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
 
-***
-##FAQ
-* [How to use tor and SOCKS proxy with Persepolis](https://github.com/persepolisdm/persepolis/wiki/Privoxy) 
-
-
-***
-##The Team:
+#The Team
 * [Alireza Amirsamimi](https://github.com/alireza-amirsamimi)
  * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
 * [Mohammadreza Abdollahzadeh](https://github.com/morealaz)
@@ -41,6 +39,3 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
  * [Email](mailto:sadegh@webgo.ir?Subject=Github-Persepolis)
 * [Jafar Akhondali](https://github.com/JafarAkhondali)
  * [Email](mailto:jafar.akhondali@yahoo.com?Subject=Github-Persepolis)
-
-
-***
