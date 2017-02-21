@@ -6,13 +6,23 @@ Open your addon pages in firefox:
 
 then click on preferences and click add write Persepolis Download Manager and select this file for executble path (in linux):
 
-    $ /usr/bin/persepolis
+```
+    /usr/bin/persepolis
+```
 
 On Mac: 
-    $ /Applications/Persepolis Download Manager.app/Contents/MacOS/Persepolis Download Manager 
+
+```
+    /Applications/Persepolis Download Manager.app/Contents/MacOS/Persepolis Download Manager 
+```
 
 then in the white field copy/paste the following codes:
-    $  [--link URL][--name FNAME][--referer REFERER][--headers HEADERS][--agent UA][--cookie COOKIE]
+
+```
+    [--link URL][--name FNAME][--referer REFERER][--headers HEADERS][--agent UA][--cookie COOKIE]
+```
+
+![image](https://persepolisdm.github.io/img/portfolio/screen11.png)
 
 then at the end click on the advance tab and uncheck automatic download manager detection
 
