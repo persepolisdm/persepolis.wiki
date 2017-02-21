@@ -56,6 +56,12 @@ Now start Privoxy! for systemd (newer linux base os like arch and Fedora and ubu
     sudo systemctl start privoxy
 ```
 
+now enable it in systemd
+
+```
+    sudo systemctl enable privoxy
+```
+
 for init system(older linux base os) use this code 
   
 ```
