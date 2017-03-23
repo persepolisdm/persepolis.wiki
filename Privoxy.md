@@ -1,9 +1,9 @@
 SOCKS proxies (for example Tor and Tor Browser) can not be used for aria2 and persepolis . you must convert them to http proxy .
 for this reason we suggest Privoxy.
 
-##In Linux
+## In Linux
 
-###First install Privoxy
+### First install Privoxy
 in ArchLinux:
 
 ```
