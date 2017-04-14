@@ -26,7 +26,7 @@ You can schedule your download very easy!
 
     Click on "Start this queue" button form main window toolbar.
 
-5- Shutdowning computer automatically after queue completed:
+5- Shutting down computer automatically after queue completed:
 
     When you start queue you can select "Shut down" from after download section (see bottom-left panel after queue started)
     Click apply!
