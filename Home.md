@@ -25,6 +25,9 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 
 #FAQ
 * [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
+* [How to schedule my downloads](How-to-create-queue)
+* [How to create download queue](How-to-create-queue)
+
 
 #The Team
 * [Alireza Amirsamimi](https://github.com/alireza-amirsamimi)
