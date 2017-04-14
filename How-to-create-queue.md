@@ -18,13 +18,16 @@ You can schedule your download very easy!
     Select your queue from "add to catecory" section.
 
 3- Schedule queue:
+
     Select your queue from catecory(left side panel).
     Set start time and end time for your queue (see bottom-left panel).
     
 4- Starting queue:
+
     Click on "Start this queue" button form main window toolbar.
 
 5- Shutdowning computer automatically after queue completed:
+
     When you start queue you can select "Shut down" from after download section (see bottom-left panel after queue started)
     Click apply!
     
