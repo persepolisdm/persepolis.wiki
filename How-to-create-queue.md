@@ -1,8 +1,10 @@
 You can schedule your download very easy!
+
 1- Create a queue
     Choose "Create new queue" form Queue in menu toolbar and select a unic name for it.
 
 2- Add your downloads to the queue.
+
     A. If you created download before:
     Right click on downloads and send them to the queue with "Send to" option.
     
