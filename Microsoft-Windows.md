@@ -1,4 +1,5 @@
 For installing Persepolis on Windows :
+
 1- Find your CPU architecture . 64 bit or 32 bit .Do you need help?! [see this link](https://superuser.com/questions/321988/how-do-i-determine-if-my-windows-is-32-bit-or-64-bit-using-a-command)
 
 2- Download right exe package . 
