@@ -17,6 +17,10 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 * Mac OS
  * [Mac OS](MacOS-Installer)
 
+* Microsoft Windows
+ *  [Microsoft Windows](Microsoft-Windows)
+
+
 * [Installing from source](git_installation_instruction)
 
 #Plugins

@@ -4,16 +4,35 @@ Open your addon pages in firefox:
 
 ![image](https://camo.githubusercontent.com/5e27648665a4f00f4607c88602ccaa20f3b048b2/687474703a2f2f73392e7069636f66696c652e636f6d2f66696c652f383236393037333936382f6164646f6e732e6a7067)
 
-then click on preferences and click add write Persepolis Download Manager and select this file for executble path (in linux):
+then click on preferences and click add write Persepolis Download Manager and select this file for executble path:
+
+#### On GNU/Linux    
 
 ```
     /usr/bin/persepolis
 ```
 
-On Mac: 
+#### On Mac: 
 
 ```
     /Applications/Persepolis Download Manager.app/Contents/MacOS/Persepolis Download Manager 
+```
+
+#### On BSD
+
+```
+    /usr/local/bin/persepolis
+```
+
+
+
+#### On Windows
+
+Persepolis exe file in installation folder
+
+```
+    C:\Program Files\Persepolis Download Manager\Persepolis Download Manager.exe
+
 ```
 
 then in the white field copy/paste the following codes:
