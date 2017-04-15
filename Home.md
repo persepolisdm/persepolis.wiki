@@ -3,7 +3,7 @@ Welcome to the Persepolis wiki!
 Here you'll get documentation and helps for [Persepolis Download Manager](https://githuib.com/persepolisdm/persepolis)
 
 # Installation
-* GNU/Linux
+## GNU/Linux
  * [Arch Linux](Arch-Linux-Installer)
  * [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](Ubuntu-installation-instruction)
  * [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian_installation_instruction)
@@ -11,29 +11,29 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
  * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
  * [Other Linux distributions](other_linux_distributions)
 
-* BSD
+### BSD
  * [FreeBSD](FreeBSD-Support)
 
-* Mac OS
+### Mac OS
  * [Mac OS](MacOS-Installer)
 
-* Microsoft Windows
+### Microsoft Windows
  *  [Microsoft Windows](Microsoft-Windows)
 
-
+### Installing from source
 * [Installing from source](git_installation_instruction)
 
-#Plugins
+## Plugins
 * [Firefox Integration](Firefox-Flashgot-Plugin)
 * [Google Chrome and Chromium Integration](Chrome-Extension)
 
-#FAQ
+## FAQ
 * [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
 * [How to schedule my downloads](How-to-create-queue)
 * [How to create download queue](How-to-create-queue)
 
 
-#The Team
+## The Team
 * [Alireza Amirsamimi](https://github.com/alireza-amirsamimi)
  * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
 * [Mohammadreza Abdollahzadeh](https://github.com/morealaz)
