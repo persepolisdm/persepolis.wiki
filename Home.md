@@ -6,10 +6,10 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
 ## GNU/Linux
  * [Arch Linux](Arch-Linux-Installer)
  * [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](Ubuntu-installation-instruction)
- * [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian_installation_instruction)
+ * [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian-installation-instruction)
  * [Fedora](Fedora-Installer)
  * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
- * [Other Linux distributions](other_linux_distributions)
+ * [Other Linux distributions](other-linux-distributions)
 
 ### BSD
  * [FreeBSD](FreeBSD-Support)
@@ -21,7 +21,7 @@ Here you'll get documentation and helps for [Persepolis Download Manager](https:
  *  [Microsoft Windows](Microsoft-Windows)
 
 ### Installing from source
-* [Installing from source](git_installation_instruction)
+* [Installing from source](git-installation-instruction)
 
 ## Plugins
 * [Firefox Integration](Firefox-Flashgot-Plugin)

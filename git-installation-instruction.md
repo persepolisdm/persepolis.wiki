@@ -5,19 +5,19 @@ any reason follow this instructions .
 ##Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
-You must have `aria2` , `pulseaudio-utils` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle`  installed.
+You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle`  installed.
 
 #### Installing Dependencies for Archlinux
 
-    $ sudo pacman -S aria2 vorbis-tools libnotify python-pyqt5 qt5-svg python-requests python-setproctitle
+    $ sudo pacman -S aria2 libnotify python-pyqt5 qt5-svg python-requests python-setproctitle
 
 #### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 
-    $ sudo apt-get install aria2 pulseaudio-utils libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle
+    $ sudo apt-get install aria2 libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle
 
 #### Installing Dependencies for Fedora
 
-    $ sudo dnf install aria2 pulseaudio-utils libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle
+    $ sudo dnf install aria2 libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle
 
 
 
