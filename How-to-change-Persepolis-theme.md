@@ -20,16 +20,17 @@ In diffrent operating systems , you have diffrent style options . but Fusion sty
 
 
 
-#### operating system : Mac OSX , Style : Macintosh , Color Scheme : System
+#### operating system: Mac OSX , Style : Macintosh , Color Scheme : System
 ![ScreenShot](https://raw.githubusercontent.com/persepolisdm/persepolis/master/screenshots/mac.png)
 
 
 
-#### operating system : MicroSoft Windows , Style : Windows Vista , Color Scheme : System
+#### operating system: MicroSoft Windows , Style : Windows Vista , Color Scheme : System
 ![ScreenShot](https://raw.githubusercontent.com/persepolisdm/persepolis/master/screenshots/windows.png)
 
 
-
+### operating system: ArchLinux + XFCE , Style: Fusion Color Scheme: Persepolis Dark Red
+![ScreenShot](http://s1.picofile.com/file/8264685926/persepolis.jpg)
 
 
 
