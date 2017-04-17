@@ -5,7 +5,7 @@ For installing Persepolis on Windows :
 2- Download right exe package . 
 [Download installation Package here](https://github.com/persepolisdm/persepolis/releases) .
 
-3- Double click on exe file and installation will started.
+3- Double click on exe file and installation will be started.
 
 4- After installation finished , Click on Persepolis icon to starting Persepolis. if you see this window , then click allow access.
 
