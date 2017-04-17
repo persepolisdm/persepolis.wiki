@@ -16,17 +16,17 @@ In diffrent operating systems , you have diffrent style options . but Fusion sty
 
 
 #### operating system: ArchLinux + KDE >> Style: Breeze , Color Scheme: System 
-![ScreenShot](https://raw.githubusercontent.com/persepolisdm/persepolis/master/screenshots/persepolis.png)
+![ScreenShot](https://persepolisdm.github.io/img/screen/persepolis.png)
 
 
 
 #### operating system: Mac OSX , Style: Macintosh , Color Scheme: System
-![ScreenShot](https://raw.githubusercontent.com/persepolisdm/persepolis/master/screenshots/mac.png)
+![ScreenShot](https://persepolisdm.github.io/img/screen/mac.png)
 
 
 
 #### operating system: MicroSoft Windows , Style: Windows Vista , Color Scheme: System
-![ScreenShot](https://raw.githubusercontent.com/persepolisdm/persepolis/master/screenshots/windows.png)
+![ScreenShot](https://persepolisdm.github.io/img/screen/windows.png)
 
 
 #### operating system: ArchLinux + XFCE , Style: Fusion Color Scheme: Persepolis Dark Red
