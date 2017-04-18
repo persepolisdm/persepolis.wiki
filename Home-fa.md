@@ -6,34 +6,34 @@
 
 ## گنو/لینوکس
 
- * [آرچ لینوکس](Arch-Linux-Installer_fa)
- * [اوبونتو و زیر مجموعه های اوبونتو (زوبونتو و کوبونتو و مینت و ...)](Ubuntu-installation-instruction_fa)
- * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction_fa)
- * [فدورا](Fedora-Installer_fa)
- * [اپن سوزه](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis_fa)
- * [بقیه توزیع ها](other-linux-distributions_fa)
+ * [آرچ لینوکس](Arch-Linux-Installer-fa)
+ * [اوبونتو و زیر مجموعه های اوبونتو (زوبونتو و کوبونتو و مینت و ...)](Ubuntu-installation-instruction-fa)
+ * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction-fa)
+ * [فدورا](Fedora-Installer-fa)
+ * [اپن سوزه](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis-fa)
+ * [بقیه توزیع ها](other-linux-distributions-fa)
 
 ### بی اس دی
- * [فری بی اس دی](FreeBSD-Support_fa)
+ * [فری بی اس دی](FreeBSD-Support-fa)
 
 ### مکینتاش
- * [راهنمای نصب روی مکینتاش و ...](MacOS-Installer_fa)
+ * [راهنمای نصب روی مکینتاش و ...](MacOS-Installer-fa)
 
 ### مایکروسافت ویندوز
- *  [راهنمای نصب روی ویندوز](Microsoft-Windows_fa)
+ *  [راهنمای نصب روی ویندوز](Microsoft-Windows-fa)
 
 ### نصب با کد منبع (سورس)
-* [نصب با سورس](git-installation-instruction_fa)
+* [نصب با سورس](git-installation-instruction-fa)
 
 ## افزونه ها
-* [اتصال پرسپولیس به فایرفاکس](Firefox-Flashgot-Plugin_fa)
-* [اتصال پرسپولیس به کروم و کرومیوم](Chrome-Extension_fa)
+* [اتصال پرسپولیس به فایرفاکس](Firefox-Flashgot-Plugin-fa)
+* [اتصال پرسپولیس به کروم و کرومیوم](Chrome-Extension-fa)
 
 ## سوالات رایج
-* [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](Privoxy_fa) 
-* [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue_fa)
-* [چگونه صف دانلود بسازیم؟](How-to-create-queue_fa)
-* [چگونه تم پرسپولیس رو تغییر دهیم؟](How-to-change-Persepolis-theme_fa)
+* [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](Privoxy-fa) 
+* [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue-fa)
+* [چگونه صف دانلود بسازیم؟](How-to-create-queue-fa)
+* [چگونه تم پرسپولیس رو تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
 
 
 ## تیم توسعه دهنده پرسپولیس
