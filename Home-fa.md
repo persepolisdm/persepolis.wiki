@@ -14,7 +14,7 @@
  * [بقیه توزیع ها](other-linux-distributions-fa)
 
 ### بی اس دی
- * [فری بی اس دی](FreeBSD-Support-fa)
+ * [فری بی اس دی](FreeBSD-Support)
 
 ### مکینتاش
  * [راهنمای نصب روی مکینتاش و ...](MacOS-Installer-fa)
