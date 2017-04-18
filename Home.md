@@ -2,52 +2,8 @@ Welcome to the Persepolis wiki!
 
 Here you'll get documentation and helps for [Persepolis Download Manager](https://githuib.com/persepolisdm/persepolis)
 
-# Installation
-## GNU/Linux
- * [Arch Linux](Arch-Linux-Installer)
- * [Ubuntu base OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](Ubuntu-installation-instruction)
- * [Debian base OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian-installation-instruction)
- * [Fedora](Fedora-Installer)
- * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
- * [Other Linux distributions](other-linux-distributions)
+* Select your Language
+* [English](Home_en)
 
-### BSD
- * [FreeBSD](FreeBSD-Support)
+* [فارسی](Home_fa)
 
-### Mac OS
- * [Mac OS](MacOS-Installer)
-
-### Microsoft Windows
- *  [Microsoft Windows](Microsoft-Windows)
-
-### Installing from source
-* [Installing from source](git-installation-instruction)
-
-## Plugins
-* [Firefox Integration](Firefox-Flashgot-Plugin)
-* [Google Chrome and Chromium Integration](Chrome-Extension)
-
-## FAQ
-* [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
-* [How to schedule my downloads](How-to-create-queue)
-* [How to create download queue](How-to-create-queue)
-* [How to change Persepolis theme](How-to-change-Persepolis-theme)
-
-
-## The Team
-* [Alireza Amirsamimi](https://github.com/alireza-amirsamimi)
- * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
-* [Mohammadreza Abdollahzadeh](https://github.com/morealaz)
- * [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
-* [Mostafa Asadi](https://github.com/mostafaasadi)
- * [Email](mailto:mostafaasadi73@gmail.com?Subject=Github-Persepolis)
-* [MohammadAmin Vahedinia](https://github.com/Mr0Null)
- * [Email](mailto:mohammadamin@beeit.ir?Subject=Github-Persepolis)
-* [Sadegh Alirezaie](https://github.com/Alirezaies)
- * [Email](mailto:sadegh@webgo.ir?Subject=Github-Persepolis)
-* [Jafar Akhondali](https://github.com/JafarAkhondali)
- * [Email](mailto:jafar.akhondali@yahoo.com?Subject=Github-Persepolis)
-
-
-## test
-* [فارسی](test)
