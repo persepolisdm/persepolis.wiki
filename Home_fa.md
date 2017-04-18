@@ -1,7 +1,10 @@
 <div dir="rtl"> 
 # فارسی
+
 # راهنمای نصب
+
 ## گنو/لینوکس
+
  * [آرچ لینوکس](Arch-Linux-Installer_fa)
  * [اوبونتو و زیر مجموعه های اوبونتو (زوبونتو و کوبونتو و مینت و ...)](Ubuntu-installation-instruction_fa)
  * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction_fa)
