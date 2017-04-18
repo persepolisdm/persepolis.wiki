@@ -11,7 +11,7 @@
 
 مثلا اگر از yaourt استفاده میکنید با این دوستورها میتوانید پرسپولیس را نصب کنید:
 
-<div dir="ltl">
+<div dir="ltr">
  
     $ yaourt -S persepolis
 
@@ -19,6 +19,6 @@
  
 یا اگر میخواهید با آخرین تغییرات روی گیت هاب نصب کنید :
 
-<div dir="ltl"> 
+<div dir="ltr"> 
 
     $ yaourt -S persepolis-git
