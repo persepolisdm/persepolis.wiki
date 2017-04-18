@@ -1,4 +1,5 @@
 <div dir="rtl"> 
+
 # فارسی
 
 # راهنمای نصب
@@ -28,7 +29,7 @@
 * [اتصال پرسپولیس به فایرفاکس](Firefox-Flashgot-Plugin_fa)
 * [اتصال پرسپولیس به کروم و کرومیوم](Chrome-Extension_fa)
 
-## FAQ
+## سوالات رایج
 * [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](Privoxy_fa) 
 * [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue_fa)
 * [چگونه صف دانلود بسازیم؟](How-to-create-queue_fa)
@@ -38,7 +39,7 @@
 ## تیم توسعه دهنده پرسپولیس
 * [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi)
  * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
-* [محمدرضا علدالله زاده](https://github.com/morealaz)
+* [محمدرضا عبدالله زاده](https://github.com/morealaz)
  * [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
 * [مصطفی اسدی](https://github.com/mostafaasadi)
  * [Email](mailto:mostafaasadi73@gmail.com?Subject=Github-Persepolis)
