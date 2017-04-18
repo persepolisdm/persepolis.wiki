@@ -3,7 +3,7 @@ Welcome to the Persepolis wiki!
 Here you'll get documentation and helps for [Persepolis Download Manager](https://githuib.com/persepolisdm/persepolis)
 
 * Select your Language
-* [English](Home_en)
+* [English](Home-en)
 
-* [فارسی](Home_fa)
+* [فارسی](Home-fa)
 
