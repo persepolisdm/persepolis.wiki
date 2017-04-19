@@ -1,7 +1,7 @@
 SOCKS proxies (for example Tor and Tor Browser) can not be used for aria2 and persepolis . you must convert them to http proxy .
 for this reason we suggest Privoxy.
 
-## In Linux
+## For GNU/Linux
 
 ### First install Privoxy
 in ArchLinux:
@@ -71,3 +71,24 @@ for init system(older linux base os) use this code
 now you can use "ip : 127.0.0.1 ,  port : 8118" instead of "ip : 127.0.0.1 , port : 9050" in persepolis!
 enjoy!
 
+
+## For Windows
+
+Download the last privoxy instsller (32 bit build for both of 32 and 64 architect) from http://www.privoxy.org/ and run it.
+after installation finished run privoxy.
+from Options menu select "Edit Main Configuration" , privoxy will open its config file in text editor like notepad.
+assume that you are using Tor and port and ip is 127.0.0.1 and 9050 , add this lines at the end of privoxy config file.  
+if you use another SOCKS proxies change port and ip numbers :
+
+```
+forward-socks5 / 127.0.0.1:9050  .
+forward-socks4a / 127.0.0.1:9050 .
+forward-socks5t / 127.0.0.1:9050 .
+forward         192.168.*.*/     .
+forward            10.*.*.*/     .
+forward           127.*.*.*/     .
+forward           localhost/     .
+```
+
+It is recommanded to enable privoxy at startup from Privoxy options and restart windows after this configuration
+now you can use "ip : 127.0.0.1 , port : 8118" as http proxy in persepolis and  anywhere else.
