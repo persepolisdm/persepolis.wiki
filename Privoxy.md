@@ -74,7 +74,7 @@ enjoy!
 
 ## For Windows
 
-Download the last privoxy instsller (32 bit build for both of 32 and 64 architect) from http://www.privoxy.org/ and run it.
+Download the last privoxy instsller from [this link](http://www.silvester.org.uk/privoxy/Windows/3.0.26%20%28stable%29/privoxy_setup_3.0.26.exe) and run it.
 after installation finished run privoxy.
 from Options menu select "Edit Main Configuration" , privoxy will open its config file in text editor like notepad.
 assume that you are using Tor and port and ip is 127.0.0.1 and 9050 , add this lines at the end of privoxy config file.  
@@ -90,5 +90,5 @@ forward           127.*.*.*/     .
 forward           localhost/     .
 ```
 
-It is recommanded to enable privoxy at startup from Privoxy options and restart windows after this configuration
+It is recommanded to enable privoxy to run at startup from Privoxy options and restart windows after this configuration.
 now you can use "ip : 127.0.0.1 , port : 8118" as http proxy in persepolis and  anywhere else.
