@@ -74,7 +74,7 @@ enjoy!
 
 ## For Windows
 
-Download the last privoxy instsller from [this link](http://www.silvester.org.uk/privoxy/Windows/3.0.26%20%28stable%29/privoxy_setup_3.0.26.exe) and run it.
+Download the last privoxy installer from [this link](http://www.silvester.org.uk/privoxy/Windows/3.0.26%20%28stable%29/privoxy_setup_3.0.26.exe) and run it.
 after installation finished run privoxy.
 from Options menu select "Edit Main Configuration" , privoxy will open its config file in text editor like notepad.
 assume that you are using Tor and port and ip is 127.0.0.1 and 9050 , add this lines at the end of privoxy config file.  
