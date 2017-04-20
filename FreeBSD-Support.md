@@ -4,9 +4,6 @@ To install Persepolis on FreeBSD you need to install following packages first:
 * aria2
   * To install the port: `cd /usr/ports/www/aria2/ && make install clean`
   * To add the package: `pkg install aria2`
-* pulseaudio
-  * To install the port: `cd /usr/ports/audio/pulseaudio/ && make install clean`
-  * To add the package: `pkg install pulseaudio`
 * libnotify
   * To install the port: `cd /usr/ports/devel/libnotify/ && make install clean`
   * To add the package: `pkg install libnotify`
@@ -22,6 +19,9 @@ To install Persepolis on FreeBSD you need to install following packages first:
   * To install the port: `cd /usr/ports/www/py3-requests/ && make install clean`
 * py3-setproctitle
   * To install the port: `cd /usr/ports/devel/py3-setproctitle/ && make install clean`
+* pulseaudio(optional dependency for playing sound notifications)
+  * To install the port: `cd /usr/ports/audio/pulseaudio/ && make install clean`
+  * To add the package: `pkg install pulseaudio`
 
 You can install them using `pkg` or Ports, but Python packages need some configuration before install, especially `py3-qt5`, so use Ports for installing Python packages as explained follow:
   
