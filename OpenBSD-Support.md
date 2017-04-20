@@ -4,9 +4,7 @@ To install Persepolis on OpenBSD you need to install following packages first:
 * aria2
   * To install the port: `cd /usr/ports/www/aria2/ && make install clean`
   * To add the package: `doas pkg_add aria2`
-* pulseaudio
-  * To install the port: `cd /usr/ports/audio/pulseaudio/ && make install clean`
-  * To add the package: `doas pkg_add pulseaudio`
+
 * libnotify
   * To install the port: `cd /usr/ports/devel/libnotify/ && make install clean`
   * To add the package: `doas pkg_add libnotify`
@@ -25,6 +23,9 @@ To install Persepolis on OpenBSD you need to install following packages first:
 * py3-setproctitle
   * To install the port: `cd /usr/ports/devel/py3-setproctitle/ && make install clean`
   * To add the package: `doas pkg_add py3-setproctitle`
+* pulseaudio (optional dependency for playing sound notifications)
+  * To install the port: `cd /usr/ports/audio/pulseaudio/ && make install clean`
+  * To add the package: `doas pkg_add pulseaudio`
 
 You can install them using `pkg_add` or Ports.
 
