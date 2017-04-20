@@ -13,8 +13,9 @@
  * [اپن سوزه](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
  * [بقیه توزیع ها](other-linux-distributions-fa)
 
-### بی اس دی
- * [فری بی اس دی](FreeBSD-Support)
+### خانواده BSD
+ * [راهنمای نصب بر روی FreeBSD](FreeBSD-Support)
+ * [راهنمای نصب بر روی OpenBSD](OpenBSD-Support)
 
 ### مکینتاش
  * [راهنمای نصب روی مکینتاش و ...](MacOS-Installer-fa)
@@ -39,7 +40,7 @@
 ## تیم توسعه دهنده پرسپولیس
 * [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi)
  * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
-* [محمدرضا عبدالله زاده](https://github.com/morealaz)
+* [محمدرضا عبداله زاده](https://github.com/morealaz)
  * [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
 * [مصطفی اسدی](https://github.com/mostafaasadi)
  * [Email](mailto:mostafaasadi73@gmail.com?Subject=Github-Persepolis)

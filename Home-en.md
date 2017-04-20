@@ -10,6 +10,7 @@
 
 ### BSD
  * [FreeBSD](FreeBSD-Support)
+ * [OpenBSD](OpenBSD-Support)
 
 ### Mac OS
  * [Mac OS](MacOS-Installer)
