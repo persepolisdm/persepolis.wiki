@@ -38,8 +38,7 @@
 
 
 ## تیم توسعه دهنده پرسپولیس
-* [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi)
- * [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
+* [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi) --- [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
 * [محمدرضا عبداله زاده](https://github.com/morealaz)
  * [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
 * [مصطفی اسدی](https://github.com/mostafaasadi)
