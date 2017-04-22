@@ -38,17 +38,12 @@
 
 
 ## تیم توسعه دهنده پرسپولیس
-* [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi) --- [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
-* [محمدرضا عبداله زاده](https://github.com/morealaz)
- * [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
-* [مصطفی اسدی](https://github.com/mostafaasadi)
- * [Email](mailto:mostafaasadi73@gmail.com?Subject=Github-Persepolis)
-* [محمدامین واحدی نیا](https://github.com/Mr0Null)
- * [Email](mailto:mohammadamin@beeit.ir?Subject=Github-Persepolis)
-* [صادق علیرضایی](https://github.com/Alirezaies)
- * [Email](mailto:sadegh@webgo.ir?Subject=Github-Persepolis)
-* [جعفر آخوندعلی](https://github.com/JafarAkhondali)
- * [Email](mailto:jafar.akhondali@yahoo.com?Subject=Github-Persepolis)
+* [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi) - [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
+* [محمدرضا عبداله زاده](https://github.com/morealaz) - [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
+* [مصطفی اسدی](https://github.com/mostafaasadi) - [Email](mailto:mostafaasadi73@gmail.com?Subject=Github-Persepolis)
+* [محمدامین واحدی نیا](https://github.com/Mr0Null) - [Email](mailto:mohammadamin@beeit.ir?Subject=Github-Persepolis)
+* [صادق علیرضایی](https://github.com/Alirezaies) - [Email](mailto:sadegh@webgo.ir?Subject=Github-Persepolis)
+* [جعفر آخوندعلی](https://github.com/JafarAkhondali) - [Email](mailto:jafar.akhondali@yahoo.com?Subject=Github-Persepolis)
 
 
 
