@@ -27,12 +27,24 @@ sudo apt-get update
 
 
 ```
-W: GPG error: http://ppa.launchpad.net/persepolis/ppa/ubuntu xenial InRelease: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY AC4E8D9CDCB0980D
+W: GPG error: http://ppa.launchpad.net/persepolis/ppa/ubuntu xenial InRelease: 
+The following signatures couldn't be verified because the public key is
+ not available: NO_PUBKEY AC4E8D9CDCB0980D
 ```
 
 <div dir="rtl"> 
+اول از همه کلیدی که در پیعام خطا هست را کپی کنید . در مثال من کلید AC4E8D9CDCB0980D هست . 
+این دستور را اجرا کنید
 
-این دستور رو اجرا کنید
+<div dir="ltr"> 
+
+
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys کلید-کپی-شده
+```
+<div dir="rtl"> 
+
+که برای مثال بالا به این شکل است
 
 <div dir="ltr"> 
 
