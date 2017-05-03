@@ -49,7 +49,7 @@
 <div dir="ltr"> 
 
 ```
-    [--link URL][--name FNAME][--referer REFERER][--headers HEADERS][--agent UA][--cookie COOKIE]
+[--link URL][--name FNAME][--referer REFERER][--headers HEADERS][--agent UA][--cookie COOKIE]
 ```
 
 <div dir="rtl"> 
