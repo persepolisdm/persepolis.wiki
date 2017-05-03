@@ -38,7 +38,7 @@ Persepolis exe file in installation folder
 then in the white field copy/paste the following codes:
 
 ```
-    [--link URL][--name FNAME][--referer REFERER][--headers HEADERS][--agent UA][--cookie COOKIE]
+[--link URL][--name FNAME][--referer REFERER][--headers HEADERS][--agent UA][--cookie COOKIE]
 ```
 
 ![image](https://persepolisdm.github.io/img/portfolio/screen11.png)
