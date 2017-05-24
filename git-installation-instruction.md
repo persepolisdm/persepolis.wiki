@@ -2,7 +2,7 @@ If you are using ArchLinux base os or ubuntu base os or fedora base os or OpenSu
 You can find installation instructions in our [website](http://persepolisdm.github.io/) , beucause git version is on development and not stable . but if you want install persepolis from git for
 any reason follow this instructions .
 
-##Linux
+## Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
 You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle`  installed.
