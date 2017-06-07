@@ -5,19 +5,19 @@ any reason follow this instructions .
 ## Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
-You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle`  installed.
+You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `sound-theme-freedesktop`  installed.
 
 #### Installing Dependencies for Archlinux
 
-    $ sudo pacman -S aria2 libnotify python-pyqt5 qt5-svg python-requests python-setproctitle
+    $ sudo pacman -S aria2 libnotify python-pyqt5 qt5-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop
 
 #### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 
-    $ sudo apt-get install aria2 libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle
+    $ sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools
 
 #### Installing Dependencies for Fedora
 
-    $ sudo dnf install aria2 libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle
+    $ sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools
 
 
 
@@ -28,11 +28,11 @@ You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `py
 
 to install
 
-    $ bash install 
+    $ sudo python setup.py install
 
 to uninstall,
 
-    $ bash uninstall
+    $ sudo python uninstall.py
 
 
 
