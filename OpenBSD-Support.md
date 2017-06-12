@@ -7,7 +7,7 @@ To install Persepolis on OpenBSD you need to install following packages first:
   * To install the port: `cd /usr/ports/www/aria2/ && make install clean`
 
 * libnotify
-  * To add the package: `doas pkg_add libnotify
+  * To add the package: `doas pkg_add libnotify`
   or
   * To install the port: `cd /usr/ports/devel/libnotify/ && make install clean`
 
