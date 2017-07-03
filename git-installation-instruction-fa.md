@@ -61,7 +61,7 @@
 <div dir="ltr">
 
 ```
-    sudo python setup.py install
+    sudo python3 setup.py install
 ```
 
 <div dir="rtl">
@@ -71,7 +71,7 @@
 <div dir="ltr">
 
 ```
-    sudo python uninstall.py
+    sudo python3 uninstall.py
 ```
 
 
