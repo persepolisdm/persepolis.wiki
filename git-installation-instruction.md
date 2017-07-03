@@ -28,11 +28,11 @@ You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `py
 ```
 to install
 ```
-     sudo python setup.py install
+     sudo python3 setup.py install
 ```
 to uninstall,
 ```
-    sudo python uninstall.py
+    sudo python3 uninstall.py
 ```
 
 
