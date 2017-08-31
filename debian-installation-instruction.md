@@ -1,4 +1,4 @@
-For debian base os (Debian , Raspbian , Deepin , KaliLinux , ... ) you can download deb file from (here)[https://github.com/persepolisdm/persepolis/releases] and install it yourself!
+For debian based os (Debian , Raspbian , Deepin , KaliLinux , ... ) you can download deb file from (here)[https://github.com/persepolisdm/persepolis/releases] and install it yourself!
 or you can use our launchpad repository! 
 fisrt step you must add persepolis launchpad ppa (repository) to your apt source file :
 
