@@ -23,8 +23,8 @@
 
 ## Plugins
 * [Firefox Integration](Firefox-Flashgot-Plugin)
-* [Google Chrome and Chromium Integration](Chrome-Extension)
-
+* [Google Chrome and Chromium and vivaldi Integration](Chrome-Extension)
+* [Opera Integration](Opera)
 ## FAQ
 * [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
 * [How to schedule my downloads](How-to-create-queue)
