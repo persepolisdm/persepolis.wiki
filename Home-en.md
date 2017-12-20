@@ -25,12 +25,17 @@
 * [Firefox Integration](Firefox-Flashgot-Plugin)
 * [Google Chrome and Chromium and vivaldi Integration](Chrome-Extension)
 * [Opera Integration](Opera)
+
 ## FAQ
 * [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
 * [How to schedule my downloads](How-to-create-queue)
 * [How to create download queue](How-to-create-queue)
 * [How to change Persepolis theme](How-to-change-Persepolis-theme)
 
+## Contributer's guide
+* [I am newbie and I want to develope persepolis](I-am-newbie-and-I-want-to-develope-persepolis)
+* [Contributer Instructions](Contributer-Instructions)
+* [How can I test persepolis without installation](How-can-I-test-persepolis-without-installation)
 
 ## The Team
 * [Alireza Amirsamimi](https://github.com/alireza-amirsamimi) - [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)

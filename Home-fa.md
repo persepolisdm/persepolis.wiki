@@ -39,6 +39,12 @@
 * [چگونه تم پرسپولیس رو تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
 
 
+## راهنمای مشارکت کنندگان
+* [من تازه کار هستم! و میخوام در توسعه پرسپولیس مشارکت کنم](I-am-newbie-and-I-want-to-develope-persepolis)
+* [راهنمایی های مهم درباره مشارکت در توسعه پرسپولیس](Contributer-Instructions)
+* [چگونه میتوانم پرسپولیس را بدون نصب تست کنم؟](How-can-I-test-persepolis-without-installation)
+
+
 ## تیم توسعه دهنده پرسپولیس
 * [علیرضا امیرصمیمی](https://github.com/alireza-amirsamimi) - [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
 * [محمدرضا عبداله زاده](https://github.com/morealaz) - [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)

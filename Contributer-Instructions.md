@@ -1,0 +1,60 @@
+Pull requests are always welcome :) We love pull requests :)
+
+1- Use "4 spaces" for tab, please.
+
+2- Please create clear! pull requests.
+Please add comments to your codes and ... :)
+
+3- Try to use [PEP 8 style guide for python codes](https://www.python.org/dev/peps/pep-0008/).
+But don't bother your self! take it easy 😄.
+
+4- Persepolis developers are linux users but we develope persepolis for BSD, Windows and Mac too.
+So please make sure that your codes haven't problem with other platforms.
+
+you can specify a platform in your codes. see [this](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/browser_integration.py) for example.
+
+
+5- We put all the codes that related to UI in [persepolis/gui](https://github.com/persepolisdm/persepolis/tree/master/persepolis/gui) folder and we put other codes in [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) folder . 
+
+
+## I wnat to edit UI
+Please DON'T use QtDesigner for creating or modifing UIs for persepolis. code yourself! because QtDesigner creates some additional and unnecessary codes in python.
+
+
+## I want to add some new icons to the Persepolis
+1- Create a folder for your icons in [icons folder](https://github.com/persepolisdm/persepolis/tree/master/icons). You can find icons name from other icons folder.
+Please create SVG icons.
+
+2- After creating all of your icons, you must add your icons path to the [icons_resource.qrc](https://github.com/persepolisdm/persepolis/blob/master/icons/icons_resource.qrc) file. You can find example [here](https://github.com/persepolisdm/persepolis/blob/master/icons/icons_resource.qrc).
+
+3- Open your terminal, change directory with `cd` command to the icons folder, and run this command:
+`bash icons_resources_generator.sh`
+
+4- Go to [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) and edit [setting.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/setting.py) and add your icons name to the file(see iconSizeComboBoxChanged method). 
+
+5- Run persepolis from test folder(see [this](How-can-I-test-persepolis-without-installation))
+
+6- Select preferences from edit menu. select your icons and please test your icons in all sizes!(16, 24, 32, 48, 128)
+
+
+## I want to add some new color schemes
+1- See [persepolis/gui/palletes.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/gui/palettes.py) file.
+
+2- Create seperate class for you color scheme.If you are new you can copy/paste a class and edit that class :)
+
+Read this to learn about [QPallete](http://pyqt.sourceforge.net/Docs/PyQt4/qpalette.html)
+
+3- Go to [persepolis/scripts/persepolis.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/persepolis.py) file.
+See setPersepolisColorScheme methode. add your color scheme to the method. Please pay attention to setStyleSheet :)
+
+4- Go to [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) and edit [setting.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/setting.py) and add your color scheme to the file(find "set color_scheme comment"). 
+
+5- Run persepolis from test folder(see [this](How-can-I-test-persepolis-without-installation))
+
+6- Select preferences from edit menu.Select Fusion style. Select your color scheme. Restart persepolis.
+
+
+
+Good Luck!
+
+
