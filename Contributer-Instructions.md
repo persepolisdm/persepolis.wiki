@@ -17,7 +17,7 @@ you can specify a platform in your codes. see [this](https://github.com/persepol
 5- We put all the codes that related to UI in [persepolis/gui](https://github.com/persepolisdm/persepolis/tree/master/persepolis/gui) folder and we put other codes in [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) folder . 
 
 
-## I wnat to edit UI
+## I want to edit UI
 Please DON'T use QtDesigner for creating or modifing UIs for persepolis. code yourself! because QtDesigner creates some additional and unnecessary codes in python.
 
 
