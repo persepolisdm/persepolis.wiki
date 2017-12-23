@@ -21,7 +21,7 @@
 ### Installing from source
 * [Installing from source](git-installation-instruction)
 
-## Plugins
+## Extensions
 * [Firefox Integration](Firefox-Flashgot-Plugin)
 * [Google Chrome and Chromium and vivaldi Integration](Chrome-Extension)
 * [Opera Integration](Opera)
@@ -31,6 +31,7 @@
 * [How to schedule my downloads](How-to-create-queue)
 * [How to create download queue](How-to-create-queue)
 * [How to change Persepolis theme](How-to-change-Persepolis-theme)
+* [How can I disable browser extension](How-can-I-disable-browser-extension)
 
 ## Contributer's guide
 * [I am newbie and I want to develope persepolis](I-am-newbie-and-I-want-to-develope-persepolis)

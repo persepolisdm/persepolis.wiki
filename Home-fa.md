@@ -37,6 +37,7 @@
 * [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue-fa)
 * [چگونه صف دانلود بسازیم؟](How-to-create-queue-fa)
 * [چگونه تم پرسپولیس رو تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
+* [چگونه افزونه مرورگر پرسپولیس را غیرفعال کنم؟](How-can-I-disable-browser-extension-fa)
 
 
 ## راهنمای مشارکت کنندگان
