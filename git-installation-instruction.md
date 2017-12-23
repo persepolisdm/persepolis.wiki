@@ -1,5 +1,5 @@
 If you are using ArchLinux base os or ubuntu base os or fedora base os or OpenSuse base os , we recommend to use persepolis repository.
-You can find installation instructions in our [website](http://persepolisdm.github.io/) , beucause git version is on development and not stable . but if you want install persepolis from git for
+You can find installation instructions in our [website](http://persepolisdm.github.io/) , because git version is on development and not stable . but if you want install persepolis from git for
 any reason follow this instructions .
 
 ## Linux
