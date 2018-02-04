@@ -7,3 +7,5 @@
 4- run this command:
 
 `python3 ./test.py`
+
+### It's not unit test :) But it's help you to run persepolis without installation.
