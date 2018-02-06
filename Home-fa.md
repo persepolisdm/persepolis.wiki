@@ -53,6 +53,7 @@
 * [محمدامین واحدی نیا](https://github.com/Mr0Null) - [Email](mailto:mohammadamin@beeit.ir?Subject=Github-Persepolis)
 * [صادق علیرضایی](https://github.com/Alirezaies) - [Email](mailto:sadegh@webgo.ir?Subject=Github-Persepolis)
 * [جعفر آخوندعلی](https://github.com/JafarAkhondali) - [Email](mailto:jafar.akhondali@yahoo.com?Subject=Github-Persepolis)
+* [رستمی](https://github.com/hayyan71) - [Email](mailto:hayyan71@yahoo.com?Subject=Github-Persepolis)
 
 
 
