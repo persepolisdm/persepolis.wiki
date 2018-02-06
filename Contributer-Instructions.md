@@ -22,13 +22,13 @@ Please DON'T use QtDesigner for creating or modifing UIs for persepolis. code yo
 
 
 ## I want to add some new icons to the Persepolis
-1- Create a folder for your icons in [icons folder](https://github.com/persepolisdm/persepolis/tree/master/icons). You can find icons name from other icons folder.
+1- Create a folder for your icons in [resources folder](https://github.com/persepolisdm/persepolis/tree/master/resources). You can find icons name from other icons folder.
 Please create SVG icons.
 
-2- After creating all of your icons, you must add your icons path to the [icons_resource.qrc](https://github.com/persepolisdm/persepolis/blob/master/icons/icons_resource.qrc) file. You can find example [here](https://github.com/persepolisdm/persepolis/blob/master/icons/icons_resource.qrc).
+2- After creating all of your icons, you must add your icons path to the [resources.qrc](https://github.com/persepolisdm/persepolis/blob/master/resources/resources.qrc) file. You can find example [here](https://github.com/persepolisdm/persepolis/blob/master/resources/resources.qrc).
 
 3- Open your terminal, change directory with `cd` command to the icons folder, and run this command:
-`bash icons_resources_generator.sh`
+`bash resources_generator.sh`
 
 4- Go to [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) and edit [setting.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/setting.py) and add your icons name to the file(see iconSizeComboBoxChanged method). 
 
