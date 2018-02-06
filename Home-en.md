@@ -37,7 +37,7 @@
 * [I am newbie and I want to develope persepolis](I-am-newbie-and-I-want-to-develope-persepolis)
 * [Contributer Instructions](Contributer-Instructions)
 * [How can I test persepolis without installation](How-can-I-test-persepolis-without-installation)
-* [How can I translate persepolis](translators_guide)
+* [How can I translate persepolis](translators-guide)
 
 ## The Team
 * [Alireza Amirsamimi](https://github.com/alireza-amirsamimi) - [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
