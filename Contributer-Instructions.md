@@ -5,6 +5,8 @@ Pull requests are always welcome :) We love pull requests :)
 2- Please create clear! pull requests.
 Please add comments to your codes and ... :)
 
+We prefer longer but  **MORE CLEAR** codes!
+
 3- Try to use [PEP 8 style guide for python codes](https://www.python.org/dev/peps/pep-0008/).
 But don't bother your self! take it easy 😄.
 
