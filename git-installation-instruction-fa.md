@@ -9,7 +9,7 @@
 
 `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `sound-theme-freedesktop` , `python3-psutil` , `youtube-dl`
 
-
+در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
 #### کد نصب پیش نیازها در آرچ لینوکس
 
@@ -28,7 +28,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl
+    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl python3-pyqt5.qtsvg
 ```
 
 <div dir="rtl">
