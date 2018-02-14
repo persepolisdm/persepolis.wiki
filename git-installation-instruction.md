@@ -6,6 +6,7 @@ any reason follow this instructions .
 
 ### Before running install file make sure that all dependencies are installed on your system!
 You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `python3-psutil` , `sound-theme-freedesktop` , `youtube-dl`  installed.
+In some disributions you must install `python3-pyqt5.qtsvg` .
 
 #### Installing Dependencies for Archlinux
 ```
@@ -13,7 +14,7 @@ You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `py
 ```
 #### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 ```
-     sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl
+     sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl python3-pyqt5.qtsvg
 ```
 #### Installing Dependencies for Fedora
 ```
