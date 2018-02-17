@@ -10,3 +10,6 @@ For installing Persepolis on Windows :
 4- After installation finished , Click on Persepolis icon to starting Persepolis. if you see this window , then click allow access.
 
 ![ScreenShot](https://persepolisdm.github.io/img/screen/windows_firewall.jpg)
+
+
+If you want to build the package yourself, [Read This Document](https://github.com/persepolisdm/persepolis-windows-package-build).
