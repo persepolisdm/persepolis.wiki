@@ -46,6 +46,7 @@ You can also use [qss file](https://github.com/persepolisdm/persepolis/blob/mast
 2- Create seperate class for you color scheme(If you don't want to use qss).If you are new you can copy/paste a class and edit that class :)
 
 Read this to learn about [QPallete](http://pyqt.sourceforge.net/Docs/PyQt4/qpalette.html)
+Read this to learn about [QSS files](http://doc.qt.io/qt-5/stylesheet-syntax.html)
 
 3- Go to [persepolis/scripts/persepolis.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/persepolis.py) file.
 See setPersepolisColorScheme methode. add your color scheme to the method. Please pay attention to setStyleSheet :)
