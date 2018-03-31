@@ -19,3 +19,6 @@ A: Read [this.](https://github.com/persepolisdm/persepolis/wiki/Contributer-Inst
 Q: Vide finder can not find video!
 A: First: make sure you set proxy ,...(If it's necessary)
 Second: Problems are related to [youtube-dl](https://github.com/rg3/youtube-dl) or your internet connection or ....
+
+Q: I want to download only audio!
+A: Go to Prefrences window(from edit menu). Go to "Video finder options" tab. Uncheck hide audio with no video. 
