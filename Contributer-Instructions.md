@@ -41,6 +41,7 @@ Please create SVG icons.
 
 ## I want to add some new color schemes
 1- See [persepolis/gui/palletes.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/gui/palettes.py) file.
+You can also use [qss file](https://github.com/persepolisdm/persepolis/blob/master/resources/light_style.qss).
 
 2- Create seperate class for you color scheme.If you are new you can copy/paste a class and edit that class :)
 
