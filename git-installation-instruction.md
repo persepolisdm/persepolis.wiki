@@ -20,6 +20,18 @@ In some disributions you must install `python3-pyqt5.qtsvg` .
 ```
      sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl
 ```
+### OPTIONAL DEPENDENCIES:
+#### If you use GTK+ desktop environments(Gnome, Cinammon, XFCE, Budgie, ...), we recommend you to install `adwaita-qt` package.This package help you to get a uniform look between persepolis and the other applications in your desktop environments.
+
+In arch:
+      ```yaourt -S adwaita-qt5```
+
+In Debian,Ubuntu, Mint ,... : 
+      ```sudo apt-get install adwaita-qt```
+
+In Fedora:
+      ```sudo dnf install adwaita-qt```
+
 
 
 ### Installing Persepolis Download Manager itself
