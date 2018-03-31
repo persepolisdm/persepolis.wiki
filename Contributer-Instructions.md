@@ -58,7 +58,7 @@ See setPersepolisColorScheme methode. add your color scheme to the method. Pleas
 
 ## I want to add new sites to "Video Finder"
 Persepolis uses [youtube-dl](https://github.com/rg3/youtube-dl) for finding media files. So video finder [supported sites](https://rg3.github.io/youtube-dl/supportedsites.html) is related to youtube-dl, not persepolis!
-[Persepolis web extensions](https://github.com/persepolisdm/persepolis/wiki/Home-en#extensions) is automatically detect youtube links and you can send them to persepolis's video finder with a simple write-click in your browser. If you want add your favorite video site, see "supported_sites_list" list in this [file](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/mainwindow.py) 
+[Persepolis web extensions](https://github.com/persepolisdm/persepolis/wiki/Home-en#extensions) is automatically detect youtube links and you can send them to persepolis's video finder with a simple write-click in your browser. If you want add your favorite video site, see "supported_sites_list" list in this [file](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/mainwindow.py). 
 
 Good Luck!
 
