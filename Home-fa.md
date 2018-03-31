@@ -38,7 +38,7 @@
 * [چگونه صف دانلود بسازیم؟](How-to-create-queue-fa)
 * [چگونه تم پرسپولیس رو تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
 * [چگونه افزونه مرورگر پرسپولیس را غیرفعال کنم؟](How-can-I-disable-browser-extension-fa)
-
+* [چگونه از آپارات و یوتیوب و ... ویدیو دانلود کنم؟](How-can-I-download-videos-from-youtube-fa)
 
 ## راهنمای مشارکت کنندگان
 * [من تازه کار هستم! و میخوام در توسعه پرسپولیس مشارکت کنم](I-am-newbie-and-I-want-to-develope-persepolis)
