@@ -43,7 +43,7 @@ Please create SVG icons.
 1- See [persepolis/gui/palletes.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/gui/palettes.py) file.
 You can also use [qss file](https://github.com/persepolisdm/persepolis/blob/master/resources/light_style.qss).
 
-2- Create seperate class for you color scheme.If you are new you can copy/paste a class and edit that class :)
+2- Create seperate class for you color scheme(If you don't want to use qss).If you are new you can copy/paste a class and edit that class :)
 
 Read this to learn about [QPallete](http://pyqt.sourceforge.net/Docs/PyQt4/qpalette.html)
 
@@ -56,7 +56,9 @@ See setPersepolisColorScheme methode. add your color scheme to the method. Pleas
 
 6- Select preferences from edit menu.Select Fusion style. Select your color scheme. Restart persepolis.
 
-
+## I want to add new sites to "Video Finder"
+Persepolis uses [youtube-dl](https://github.com/rg3/youtube-dl) for finding media files. So video finder [supported sites](https://rg3.github.io/youtube-dl/supportedsites.html) is related to youtube-dl, not persepolis!
+[Persepolis web extensions](https://github.com/persepolisdm/persepolis/wiki/Home-en#extensions) is automatically detect youtube links and you can send them to persepolis's video finder with a simple write-click in your browser. If you want add your favorite video site, see "supported_sites_list" list in this [file](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/mainwindow.py) 
 
 Good Luck!
 
