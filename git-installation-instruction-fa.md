@@ -97,6 +97,12 @@ Fedora:
     sudo python3 uninstall.py
 ```
 
+<div dir="rtl">
 
+## مایکروسافت ویندوز
 
+[این را مطالعه کنید](https://github.com/persepolisdm/persepolis-windows-package-build)
 
+## مک
+
+[این را مطالعه کنید](https://github.com/persepolisdm/mac-package-build)
