@@ -32,7 +32,7 @@ In Debian,Ubuntu, Mint ,... :
 In Fedora:
       ```sudo dnf install adwaita-qt```
 
-
+---------------------------------------------
 
 ### Installing Persepolis Download Manager itself
 ```
@@ -48,6 +48,9 @@ to uninstall,
     sudo python3 uninstall.py
 ```
 
+## Windows
+Read [this](https://github.com/persepolisdm/persepolis-windows-package-build)
 
-
+## Mac
+Read [this](https://github.com/persepolisdm/mac-package-build)
 
