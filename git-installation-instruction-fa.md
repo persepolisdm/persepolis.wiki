@@ -33,16 +33,6 @@
     sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl python3-pyqt5.qtsvg
 ```
 
-<div dir="rtl">
-
-در بعضی توزیع های دبین بیس قدیمی مثل اوبونتو ۱۶.۰۴ ،نسخه پایتون ۲ نرم افزار youtube-dl نصب میشود. ولی پرسپولیس به نسخه پایتون ۳ این نرم افزار نیاز دارد. پس اگر توزیع شما قدیمی هست، باید یوتیوب دی ال رو با pip3 نصب کنید.
-
-<div dir="ltr">
-
-```
-   sudo apt install python3-pip 
-   sudo pip3 install youtube-dl
-```
 
 <div dir="rtl">
 
@@ -109,6 +99,20 @@ Fedora:
 ```
     sudo python3 uninstall.py
 ```
+
+
+<div dir="rtl">
+
+در بعضی توزیع های دبین بیس قدیمی مثل اوبونتو ۱۶.۰۴ ،نسخه پایتون ۲ نرم افزار youtube-dl نصب میشود. ولی پرسپولیس به نسخه پایتون ۳ این نرم افزار نیاز دارد. پس اگر توزیع شما قدیمی هست، باید یوتیوب دی ال رو با pip3 نصب کنید.
+
+<div dir="ltr">
+
+```
+   sudo apt install python3-pip 
+   sudo pip3 install youtube-dl
+```
+
+
 
 <div dir="rtl">
 
