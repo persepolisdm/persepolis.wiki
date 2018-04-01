@@ -16,6 +16,12 @@ In some disributions you must install `python3-pyqt5.qtsvg` .
 ```
      sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl python3-pyqt5.qtsvg
 ```
+
+#### In some old debian base distributions(Ubuntu 16.04, ...), youtube-dl is installed as python2 madule. But persepolis need youtube_dl as python3 madule. For solving this issue you must install youtube-dl with pip3.
+
+    sudo apt install python3-pip 
+    sudo pip3 install youtube-dl
+
 #### Installing Dependencies for Fedora
 ```
      sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl
@@ -27,7 +33,7 @@ In ArchLinux:
 
       yaourt -S adwaita-qt5
 
-In Debian,Ubuntu, Mint ,... : 
+In Debian,Ubuntu, Mint ,...(This package may not be available in old distributions) : 
 
       sudo apt-get install adwaita-qt
 
