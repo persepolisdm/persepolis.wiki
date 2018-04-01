@@ -39,8 +39,10 @@
 
 <div dir="ltr">
 
+```
    sudo apt install python3-pip 
    sudo pip3 install youtube-dl
+```
 
 <div dir="rtl">
 
