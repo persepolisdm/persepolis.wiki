@@ -62,3 +62,14 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys AC4E8D9CDCB0980D
 ```
 sudo apt-get update && sudo apt-get install persepolis
 ```
+
+<div dir="rtl"> 
+
+### اگر شما کاربر دبین تستینگ با اسم رمز باستر هستید، میتوانید پرسپولیس را از مخازن رسمی دبین نصب کنید
+
+<div dir="ltr"> 
+
+```
+sudo apt-get update && sudo apt-get install persepolis
+```
+
