@@ -39,7 +39,7 @@ then update and install persepolis
 sudo apt-get update && sudo apt-get install persepolis
 ```
 
-
+### For Debian(Buster) users
 If you are Debian testing user(Buster). You can install persepolis from Debian official repositories.
  
 ```
