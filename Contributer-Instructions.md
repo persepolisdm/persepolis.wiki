@@ -10,6 +10,8 @@ We prefer longer but  **MORE CLEAR** codes!
 3- Try to use [PEP 8 style guide for python codes](https://www.python.org/dev/peps/pep-0008/).
 But don't bother your self! take it easy 😄.
 
+We use [camelCase method](https://en.wikipedia.org/wiki/Camel_case) for naming functions and methodes. 
+
 4- Persepolis developers are linux users but we develope persepolis for BSD, Windows and Mac too.
 So please make sure that your codes haven't problem with other platforms.
 
@@ -17,7 +19,6 @@ you can specify a platform in your codes. see [this](https://github.com/persepol
 
 
 5- We put all the codes that related to UI in [persepolis/gui](https://github.com/persepolisdm/persepolis/tree/master/persepolis/gui) folder and we put other codes in [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) folder . 
-
 
 ## I want to edit UI
 Please DON'T use QtDesigner for creating or modifing UIs for persepolis. code yourself! because QtDesigner creates some additional and unnecessary codes in python.
