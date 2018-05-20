@@ -10,7 +10,7 @@ We prefer longer but  **MORE CLEAR** codes!
 3- Try to use [PEP 8 style guide for python codes](https://www.python.org/dev/peps/pep-0008/).
 But don't bother your self! take it easy 😄.
 
-We use [camelCase method](https://en.wikipedia.org/wiki/Camel_case) for naming functions and methodes. 
+We use [camelCase method](https://en.wikipedia.org/wiki/Camel_case) for naming functions and methods. 
 
 4- Persepolis developers are linux users but we develope persepolis for BSD, Windows and Mac too.
 So please make sure that your codes haven't problem with other platforms.
