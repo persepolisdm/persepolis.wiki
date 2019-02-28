@@ -25,7 +25,7 @@
 
 چگونه میتوانم سایت مورد علاقه خود را به ویدیویاب پرسپولیس اضافه کنم؟
 
-در  [اینجا](https://github.com/persepolisdm/persepolis/wiki/Contributer-Instructions) توضیح دادیدم.
+در  [اینجا](https://github.com/persepolisdm/persepolis/wiki/Contributer-Instructions) توضیح دادیم.
 
 ویدیویاب نمیتواند ویدیوی من را پیدا کند؟
 
