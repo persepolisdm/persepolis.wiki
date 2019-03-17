@@ -11,6 +11,7 @@
  * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction-fa)
  * [فدورا](Fedora-Installer-fa)
  * [اپن سوزه](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
+* [جنتو](Gentoo-Installer-fa)
  * [بقیه توزیع ها](other-linux-distributions-fa)
 
 ### خانواده BSD
