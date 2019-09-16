@@ -37,7 +37,7 @@
 * [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](Privoxy) 
 * [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue-fa)
 * [چگونه صف دانلود بسازیم؟](How-to-create-queue-fa)
-* [چگونه تم پرسپولیس رو تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
+* [چگونه تم پرسپولیس را تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
 * [چگونه افزونه مرورگر پرسپولیس را غیرفعال کنم؟](How-can-I-disable-browser-extension-fa)
 * [چگونه از آپارات و یوتیوب و ... ویدیو دانلود کنم؟](How-can-I-download-videos-from-youtube-fa)
 
