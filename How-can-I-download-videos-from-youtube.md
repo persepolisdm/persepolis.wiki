@@ -1,13 +1,25 @@
 You can download media files from Youtube and ... with Persepolis's Video Finder. 
 
 1- From "video finder" menu, select "Find Video Links".
+
 2- Copy/Pase your link.
+
 If you use Persepolis browser extenison
 [Persepolis web extensions](https://github.com/persepolisdm/persepolis/wiki/Home-en#extensions) detects youtube links automatically and you can send them to persepolis's video finder with a simple write-click in your browser. 
+
 3- Set proxy and ... from "more options tab", if it's necessary.
+
 4- Click on "Fetch media button" and wiat!
+
 5- Select quality and ... .
+
+#### If you want to select audio and video quality separately, enable "advanced options" checkbox. You can also download only video or only audio by selecting "no audio" or "no video" from audio and audio comboboxes. 
+
+#### advanced options works only for youtube.com.
+
 6- Click on download button.
+
+#### If you selected "advanced options"(perhaps "Best quality"), Persepolis will download audio and video separately and mixing them for you.
 
 ### FAQ
 Q: "Video Finder" supported sites?
@@ -19,6 +31,3 @@ A: Read [this.](https://github.com/persepolisdm/persepolis/wiki/Contributer-Inst
 Q: Vide finder can not find video!
 A: First: make sure you set proxy ,...(If it's necessary)
 Second: Problems are related to [youtube-dl](https://github.com/rg3/youtube-dl) or your internet connection or ....
-
-Q: I want to download only audio!
-A: Go to Prefrences window(from edit menu). Go to "Video finder options" tab. Uncheck hide audio with no video. 
