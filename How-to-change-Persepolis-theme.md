@@ -6,7 +6,7 @@ You can change theme or icons in Persepolis.
 
 In different operating systems , you have different style options. but Fusion style is available in all of operating systems.
 
-### Fusion style with "Dark Fusion" color scheme is recommended for MS Windows.
+#### Fusion style with "Dark Fusion" color scheme is recommended for MS Windows.
 3- Restart Persepolis.
 
 #### If you use GTK+ desktop environments(Gnome, Cinammon, Mate, XFCE, Budgie, ...), we recommend you to install `adwaita-qt` package.This package help you to get a uniform look between persepolis and the other applications in your desktop environments.
