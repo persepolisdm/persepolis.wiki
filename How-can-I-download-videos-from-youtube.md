@@ -13,13 +13,15 @@ If you use Persepolis browser extenison
 
 5- Select quality and ... .
 
-#### If you want to select audio and video quality separately, enable "advanced options" checkbox. You can also download only video or only audio by selecting "no audio" or "no video" from audio and audio comboboxes. 
+#### If you want to select audio and video quality separately, enable "advanced options" checkbox. You can also download only video or only audio. select "no audio" from audio format for downloading "only video" and select "no video" from video format combobox for "only audio". 
 
 #### advanced options works only for youtube.com.
 
 6- Click on download button.
 
 #### If you selected "advanced options"(perhaps "Best quality"), Persepolis will download audio and video separately and mixing them for you.
+
+Persepolis uses [FFmpeg](https://ffmpeg.org/) for mixing.
 
 ### FAQ
 Q: "Video Finder" supported sites?
