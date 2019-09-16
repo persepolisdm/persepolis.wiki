@@ -31,7 +31,7 @@ Please create SVG icons.
 2- After creating all of your icons, you must add your icons path to the [resources.qrc](https://github.com/persepolisdm/persepolis/blob/master/resources/resources.qrc) file. You can find example [here](https://github.com/persepolisdm/persepolis/blob/master/resources/resources.qrc).
 
 3- Open your terminal, change directory with `cd` command to the icons folder, and run this command:
-`bash resources_generator.sh`
+`bash resources_generator.sh -r`
 
 4- Go to [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) and edit [setting.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/setting.py) and add your icons name to the file(see iconSizeComboBoxChanged method). 
 
@@ -42,15 +42,15 @@ Please create SVG icons.
 
 ## I want to add some new color schemes
 1- See [persepolis/gui/palletes.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/gui/palettes.py) file.
-You can also use [qss file](https://github.com/persepolisdm/persepolis/blob/master/resources/light_style.qss).
+You can also use [qss file](https://github.com/persepolisdm/persepolis/blob/master/resources/dark_style.qss).
 
-2- Create seperate class for you color scheme(If you don't want to use qss).If you are new you can copy/paste a class and edit that class :)
+2- Create separate class for you color scheme(If you don't want to use qss). If you are new you can copy/paste a class and edit that class :)
 
 Read this to learn about [QPallete](http://pyqt.sourceforge.net/Docs/PyQt4/qpalette.html)
 Read this to learn about [QSS files](http://doc.qt.io/qt-5/stylesheet-syntax.html)
 
 3- Go to [persepolis/scripts/persepolis.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/persepolis.py) file.
-See setPersepolisColorScheme methode. add your color scheme to the method. Please pay attention to setStyleSheet :)
+See setPersepolisColorScheme method. add your color scheme to the method. Please pay attention to setStyleSheet :)
 
 4- Go to [persepolis/scripts](https://github.com/persepolisdm/persepolis/tree/master/persepolis/scripts) and edit [setting.py](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/setting.py) and add your color scheme to the file(find "set color_scheme comment"). 
 
