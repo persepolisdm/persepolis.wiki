@@ -50,9 +50,5 @@ Fedora:
 ![ScreenShot](https://persepolisdm.github.io/img/screen/windows.png)
 
 
-#### operating system: ArchLinux + XFCE , Style: Fusion Color Scheme: Persepolis Dark Red
-![ScreenShot](http://s1.picofile.com/file/8264685926/persepolis.jpg)
-
-
 
 
