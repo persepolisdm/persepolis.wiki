@@ -23,6 +23,8 @@ If you use Persepolis browser extenison
 
 Persepolis uses [FFmpeg](https://ffmpeg.org/) for mixing.
 
+<img src="https://persepolisdm.github.io/img/screen/youtube.gif" alt="drawing" width="800"/>
+
 ### FAQ
 Q: "Video Finder" supported sites?
 A: Persepolis uses [youtube-dl](https://github.com/rg3/youtube-dl) for finding media files.So video finder [supported sites](https://rg3.github.io/youtube-dl/supportedsites.html) is related to youtube-dl, not persepolis!
