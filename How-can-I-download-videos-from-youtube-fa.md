@@ -23,6 +23,8 @@
 
 ۶- روی گزینه دانلود کلیک کنید.
 
+<img src="https://persepolisdm.github.io/img/screen/youtube.gif" alt="drawing" width="800"/>
+
 ### پرسش های رایج
 ویدیویاب پرسپولیس از چه سایتهایی پشتیبانی میکند؟
 
