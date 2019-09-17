@@ -36,7 +36,7 @@ After installing this package you can select `adwaita` style.
 
 
 
-#### operating system: MicroSoft Windows , Style: Windows Vista , Color Scheme: System
+#### operating system: MicroSoft Windows , Style: Fusion , Color Scheme: Dark Fusion
 ![ScreenShot](https://persepolisdm.github.io/img/screen/windows.png)
 
 
