@@ -11,3 +11,5 @@ For example to install the latest release:
 Or may be you want latest developers changes from GitHub:
 
     $ pacaur -S persepolis-git
+
+Replace pacaur with your AUR helper.
