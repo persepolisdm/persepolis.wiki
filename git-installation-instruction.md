@@ -53,7 +53,7 @@ to uninstall,
 ```
 
 
-#### In some old distributions(Ubuntu 16.04), youtube-dl is installed as python2 madule. But persepolis need youtube_dl as python3 madule. If you get error for youtube-dl madule, you must install youtube-dl with pip3.
+#### In some old distributions(Ubuntu 16.04), youtube-dl is installed as python2 module. But persepolis need youtube_dl as python3 module. If you get error for youtube-dl module, you must install youtube-dl with pip3.
 
     sudo apt install python3-pip 
     sudo pip3 install youtube-dl
