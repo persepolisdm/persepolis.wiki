@@ -9,11 +9,11 @@
 برای نصب میتوانید از Aur helper مورد علاقه خود استفاده نمایید. 
 [AUR helper چیست؟](https://wiki.archlinux.org/index.php/AUR_helpers).  
 
-مثلا اگر از yaourt استفاده میکنید با این دستورها میتوانید پرسپولیس را نصب کنید:
+مثلا اگر از pacaur استفاده میکنید با این دستورها میتوانید پرسپولیس را نصب کنید:
 
 <div dir="ltr">
  
-    $ yaourt -S persepolis
+    $ pacaur -S persepolis
 
 <div dir="rtl">
  
@@ -21,4 +21,7 @@
 
 <div dir="ltr"> 
 
-    $ yaourt -S persepolis-git
+    $ pacaur -S persepolis-git
+
+<div dir="rtl">
+اگر از pacaur استفاده نمی‌کنید، در دستورات بالا AUR helper مورد علاقه خود را با pacaur جایگزین کنید.
