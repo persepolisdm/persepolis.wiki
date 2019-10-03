@@ -1,4 +1,4 @@
-# English
+ # English
 # Installation
 ## GNU/Linux
  * [Arch Linux](Arch-Linux-Installer)
@@ -7,6 +7,7 @@
  * [Fedora](Fedora-Installer)
  * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
  * [Gentoo](Gentoo-Installer)
+ * [Nixos](Nixos-Installer)
  * [Other Linux distributions](other-linux-distributions)
 
 ### BSD
@@ -28,7 +29,7 @@
 * [Opera Integration](Opera)
 
 ## FAQ
-* [How to use tor and SOCKS proxy with Persepolis](Privoxy) 
+* [How to use tor and SOCKS proxy with Persepolis](Privoxy)
 * [How to schedule my downloads](How-to-create-queue)
 * [How to create download queue](How-to-create-queue)
 * [How to change Persepolis theme](How-to-change-Persepolis-theme)

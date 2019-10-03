@@ -1,4 +1,4 @@
-<div dir="rtl"> 
+<div dir="rtl">
 
 # فارسی
 
@@ -12,6 +12,7 @@
  * [فدورا](Fedora-Installer-fa)
  * [اپن سوزه](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
 * [جنتو](Gentoo-Installer-fa)
+* [نیکس.او.اس](Nixos-Installer-fa)
  * [بقیه توزیع ها](other-linux-distributions-fa)
 
 ### خانواده BSD
@@ -34,7 +35,7 @@
 
 
 ## سوالات رایج
-* [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](Privoxy) 
+* [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](Privoxy)
 * [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue-fa)
 * [چگونه صف دانلود بسازیم؟](How-to-create-queue-fa)
 * [چگونه تم پرسپولیس را تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
