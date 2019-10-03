@@ -1,13 +1,13 @@
 <div dir="rtl">
 به دو شکل مختلف میتوان پرسپولیس را روی این توزیع نصب کرد:
 
-1. روش امری
+۱. روش امری
 <div dir="ltr">
   
 `nix-env install nixpkgs.persepolis`
 
 <div dir="rtl">
-2. روش اعلانی
+۲. روش اعلانی
   
 کافی ست persepolis را به فایل configuration.nix اضافه کنید:
 <div dir="ltr">
