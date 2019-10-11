@@ -40,8 +40,7 @@ sudo apt-get update && sudo apt-get install persepolis
 ```
 
 ### For Debian(Buster) users
-If you are Debian testing's user, You can install persepolis from Debian official repositories.
- 
+If you are Debian user, You can install persepolis from Debian official repositories. But it's too old!
 ```
 sudo apt update && sudo apt install persepolis
 ```
