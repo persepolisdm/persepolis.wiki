@@ -13,3 +13,20 @@ For installing Persepolis on Windows :
 
 
 If you want to build the package yourself, [Read This Document](https://github.com/persepolisdm/persepolis-windows-package-build).
+
+### Unofficial ways:
+Persepolis is maintained by volunteers on Scoop and Chcolatey.(We are appreciate that! :) )
+
+
+If you are [scoop](https://scoop.sh/) user:
+
+```
+scoop bucket add extras
+scoop install persepolis
+```
+
+If you are [Chcolatey](https://chocolatey.org/packages/persepolis) user:
+
+```
+ choco install persepolis
+```
