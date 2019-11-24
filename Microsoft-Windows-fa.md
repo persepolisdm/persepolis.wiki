@@ -31,7 +31,7 @@ wmic os get osarchitecture
 ولی به پاس زحمتشان شیوه‌های نصب را در اینجا معرفی می‌کنیم 
 و امیدواریم که برای کاربران مفید واقع شود.
 
-اگر کاربر Scoop هستید:
+اگر کاربر [Scoop](https://scoop.sh/) هستید:
 
 <div dir="ltr">
 
@@ -43,7 +43,7 @@ scoop install persepolis
 
 <div dir="rtl">
 
-اگر کاربر Chcolatey هستید:
+اگر کاربر [Chcolatey](https://chocolatey.org/packages/persepolis) هستید:
 
 
 <div dir="ltr">
