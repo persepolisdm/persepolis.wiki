@@ -15,7 +15,7 @@ For installing Persepolis on Windows :
 If you want to build the package yourself, [Read This Document](https://github.com/persepolisdm/persepolis-windows-package-build).
 
 ### Unofficial ways:
-Persepolis is maintained by volunteers on Scoop and Chcolatey.(We are appreciate that! :) )
+Persepolis is maintained by volunteers on Scoop and Chcolatey and AppGet.(We are appreciate that! :) )
 
 
 If you are [scoop](https://scoop.sh/) user:
@@ -29,4 +29,10 @@ If you are [Chcolatey](https://chocolatey.org/packages/persepolis) user:
 
 ```
  choco install persepolis
+```
+
+If you are [AppGet](https://appget.net/packages/i/persepolis) user:
+
+```
+ appget install persepolis
 ```
