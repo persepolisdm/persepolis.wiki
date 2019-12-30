@@ -26,7 +26,7 @@ wmic os get osarchitecture
 
 
 ### راه‌های نصب غیر رسمی
-بعضی از کاربران داوطلب، پرسپولیس را روی Scoop و Chcolatey قرار دادند.
+بعضی از کاربران داوطلب، پرسپولیس را روی Scoop و AppGet و Chcolatey قرار دادند.
 اگر چه اینکار از طرف تیم توسعه‌دهنده پرسپولیس انجام نشده 
 ولی به پاس زحمتشان شیوه‌های نصب را در اینجا معرفی می‌کنیم 
 و امیدواریم که برای کاربران مفید واقع شود.
@@ -50,4 +50,15 @@ scoop install persepolis
 
 ```
  choco install persepolis
+```
+
+<div dir="rtl">
+
+اگر کاربر [AppGet](https://appget.net/packages/i/persepolis) هستید:
+
+
+<div dir="ltr">
+
+```
+ appget install persepolis
 ```
