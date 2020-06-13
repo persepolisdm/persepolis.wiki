@@ -1,5 +1,6 @@
 # Installing Persepolis on [Arch Linux](https://www.archlinux.org/)
 Persepolis is available in ArchLinux official repositories.
+
     $ pacman -S persepolis
 
 # Test the latest changes:
