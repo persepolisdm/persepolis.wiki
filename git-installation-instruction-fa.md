@@ -13,13 +13,18 @@
 
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
+پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است.
+اگر در توزیع شما `pyside6` وجود دارد به جای بسته های `pyqt5` و `qt5-svg` 
+از `pyside6` و `qt6-svg` استفاده کنید. 
+`pyside6` را میتوانید از pip هم نصب کنید.
+
 #### کد نصب پیش نیازها در آرچ لینوکس
 
 
 <div dir="ltr">
 
 ```
-    sudo pacman -S aria2 libnotify python-pyqt5 qt5-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil youtube-dl ffmpeg
+    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil youtube-dl ffmpeg
 ```
 
 <div dir="rtl">
