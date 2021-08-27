@@ -8,9 +8,12 @@ any reason follow this instructions .
 You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `youtube-dl`  installed.
 In some disributions you must install `python3-pyqt5.qtsvg` .
 
+Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
+You can also install pyside from pip.
+
 #### Installing Dependencies for Archlinux
 ```
-     sudo pacman -S aria2 libnotify python-pyqt5 qt5-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil youtube-dl ffmpeg
+     sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil youtube-dl ffmpeg
 ```
 #### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 ```
