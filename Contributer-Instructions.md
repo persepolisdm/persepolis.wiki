@@ -13,7 +13,7 @@ But don't bother your self! take it easy 😄.
 We use [camelCase method](https://en.wikipedia.org/wiki/Camel_case) for naming functions and methods. 
 
 4- Persepolis developers are linux users but we develope persepolis for BSD, Windows and Mac too.
-So please make sure that your codes haven't problem with other platforms.
+So please make sure that your codes don't have any problem with other platforms.
 
 you can specify a platform in your codes. see [this](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/browser_integration.py) for example.
 
