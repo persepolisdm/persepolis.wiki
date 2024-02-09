@@ -28,8 +28,8 @@
 ### پرسش های رایج
 ویدیویاب پرسپولیس از چه سایتهایی پشتیبانی میکند؟
 
-پرسپولیس از کتابخانه آزاد و متن باز  [youtube-dl](https://github.com/rg3/youtube-dl) برای یافتن ویدیو ها استفاده میکند. پس اینکه ویدیویاب چه سایتهایی را پشتیبانی میکند، مربوط به کتابخانه [youtube-dl](https://github.com/rg3/youtube-dl) است و نه پرسپولیس! این لیست سایتهایی است که توسعه دهندگان [youtube-dl](https://github.com/rg3/youtube-dl) ارائه داده اند.
-[فهرست سایتها](https://rg3.github.io/youtube-dl/supportedsites.html)
+پرسپولیس از کتابخانه آزاد و متن باز  [youtube-dl](https://github.com/rg3/youtube-dl) برای یافتن ویدیو ها استفاده میکند. پس اینکه ویدیویاب چه سایتهایی را پشتیبانی میکند، مربوط به کتابخانه [yt-dlp](https://github.com/yt-dlp/yt-dlp) است و نه پرسپولیس! این لیست سایتهایی است که توسعه دهندگان [yt-dlp](https://github.com/rg3/youtube-dlhttps://github.com/yt-dlp/yt-dlp) ارائه داده اند.
+[فهرست سایتها](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)
 
 چگونه میتوانم سایت مورد علاقه خود را به ویدیویاب پرسپولیس اضافه کنم؟
 
@@ -37,4 +37,4 @@
 
 ویدیویاب نمیتواند ویدیوی من را پیدا کند؟
 
-اگر تنظیم پروکسی لازم است ، مطمئن شوید این کار را انجام داده اید. مشکلات ازین قبیل معمولا به کتابخانه [youtube-dl](https://github.com/rg3/youtube-dl) ربط دارد و به پرسپولیس مربوط نمیشوند.
+اگر تنظیم پروکسی لازم است ، مطمئن شوید این کار را انجام داده اید. مشکلات ازین قبیل معمولا به کتابخانه  [yt-dlp](https://github.com/rg3/youtube-dlhttps://github.com/yt-dlp/yt-dlp) ربط دارد و به پرسپولیس مربوط نمی شوند.

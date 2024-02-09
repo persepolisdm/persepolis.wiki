@@ -8,6 +8,6 @@ Persepolis is available in ArchLinux official repositories.
 
 Use your favorite [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers) for installing this.  
 
-    $ pacaur -S persepolis-git
+    $ yay -S persepolis-git
 
-Replace pacaur with your AUR helper.
+Replace yay with your AUR helper.

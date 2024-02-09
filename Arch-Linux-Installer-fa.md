@@ -21,7 +21,7 @@
 
 <div dir="ltr"> 
 
-    $ pacaur -S persepolis-git
+    $ yay -S persepolis-git
 
 <div dir="rtl">
-اگر از pacaur استفاده نمی‌کنید، در دستور بالا AUR helper مورد علاقه خود را با pacaur جایگزین کنید.
+اگر از yay استفاده نمی‌کنید، در دستور بالا AUR helper مورد علاقه خود را با yay جایگزین کنید.

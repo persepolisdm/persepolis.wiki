@@ -9,7 +9,7 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `sound-theme-freedesktop` , `python3-psutil` , `ffmpeg`, `youtube-dl`
+`aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `sound-theme-freedesktop` , `python3-psutil` , `ffmpeg`, `yt-dlp`
 
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
@@ -24,7 +24,7 @@
 <div dir="ltr">
 
 ```
-    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil youtube-dl ffmpeg
+    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -35,7 +35,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl ffmpeg python3-pyqt5.qtsvg
+    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 
@@ -48,7 +48,7 @@
 <div dir="ltr">
 
 ```
-    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools python3-psutil youtube-dl ffmpeg
+    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools python3-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -109,13 +109,13 @@ Fedora:
 <div dir="rtl">
 
 
-در بعضی توزیع های قدیمی تر مثل اوبونتو ۱۶.۰۴،نسخه پایتون ۲ نرم افزار youtube-dl نصب میشود. ولی پرسپولیس به نسخه پایتون ۳ این نرم افزار نیاز دارد. پس اگر توزیع شما اینطور هست و هنگام نصب خطا برای یوتیوب دی ال گرفتید، باید یوتیوب دی ال رو با pip3 نصب کنید.
+در بعضی توزیع های قدیمی تر مثل اوبونتو ۱۶.۰۴،نسخه پایتون ۲ نرم افزار youtube-dl نصب میشود. ولی پرسپولیس به نسخه پایتون ۳ این نرم افزار نیاز دارد. پس اگر توزیع شما اینطور هست و هنگام نصب خطا برای `yt-dlp` گرفتید، باید یوتیوب دی ال رو با pip3 نصب کنید.
 
 <div dir="ltr">
 
 ```
    sudo apt install python3-pip 
-   sudo pip3 install youtube-dl
+   python3 -m pip install -U yt-dlp
 ```
 
 

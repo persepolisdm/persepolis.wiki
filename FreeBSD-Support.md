@@ -21,6 +21,7 @@ To install Persepolis on FreeBSD you need to install following packages first:
   or
   * To add the package: `pkg install pulseaudio`
 
+* Optional dependencies are: yt-dlp and ffmpeg for downloading from youtube and ...
 
 * Before installing `python3`, `py3-qt5` and `py3-requests` packages, you must first change your system default python to python3 instead of python2. For doing this you must add following line to your system `/etc/make.conf` file:  
 **`DEFAULT_VERSIONS+= python=3.6 python3=3.6`**  

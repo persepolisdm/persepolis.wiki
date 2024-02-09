@@ -4,6 +4,8 @@ If you want to do a contribution, development or even porting Persepolis on any 
 * pulseaudio-utils
 * libnotify-bin
 * python3
-* PyQt5
-* qt5-svg
+* PyQt5 or PySide6
+* qt5-svg or qt6-svg
 * python3-requests
+* yt-dlp
+* ffmpeg

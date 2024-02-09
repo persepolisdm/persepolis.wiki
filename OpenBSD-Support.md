@@ -41,6 +41,8 @@ To install Persepolis on OpenBSD you need to install following packages first:
   or
   * To install the port: `cd /usr/ports/audio/pulseaudio/ && make install clean`
 
+* ffmpeg and yt-dlp are optional dependencies for downloading video from youtube and ...  
+  
 You can install them using `pkg_add` or Ports.
 
 ## Install Persepolis
