@@ -27,11 +27,11 @@ Persepolis uses [FFmpeg](https://ffmpeg.org/) for mixing.
 
 ### FAQ
 Q: "Video Finder" supported sites?
-A: Persepolis uses [yt-dlp](https://github.com/rg3/youtube-dlhttps://github.com/yt-dlp/yt-dlp) for finding media files.So video finder [supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) is related to youtube-dl, not persepolis!
+A: Persepolis uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) for finding media files.So video finder [supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) is related to youtube-dl, not persepolis!
 
 Q: How can I add my favorite site to "Video Finder"?
 A: Read [this.](https://github.com/persepolisdm/persepolis/wiki/Contributer-Instructions)
 
 Q: Vide finder can not find video!
 A: First: make sure you set proxy ,...(If it's necessary)
-Second: Problems are related to [yt-dlp](https://github.com/rg3/youtube-dlhttps://github.com/yt-dlp/yt-dlp) or your internet connection or ....
+Second: Problems are related to [yt-dlp](https://github.com/yt-dlp/yt-dlp) or your internet connection or ....

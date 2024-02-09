@@ -56,11 +56,11 @@ to uninstall,
 ```
 
 
-#### In some old distributions(Ubuntu 16.04), yt-dlp is installed as python2 module. But persepolis need youtube_dl as python3 module. If you get error for youtube-dl module, you must install youtube-dl with pip3.
+#### If yt-dlp is not available in your disribution, you can install it with pip3.
+```
+python3 -m pip install -U yt-dlp
 
-    sudo apt install python3-pip 
-    sudo pip3 install yt-dlp
-
+```
 
 
 ## Windows
