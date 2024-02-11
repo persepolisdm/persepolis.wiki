@@ -9,7 +9,7 @@ You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `py
 In some disributions you must install `python3-pyqt5.qtsvg` .
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
-You can also install pyside from pip.
+You can also install pyside from pip. If you want more stability, use PyQt5.
 
 #### Installing Dependencies for Archlinux
 ```
