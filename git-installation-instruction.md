@@ -5,7 +5,7 @@ any reason follow this instructions .
 ## Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
-You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`  installed.
+You must have `aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`  installed.
 In some disributions you must install `python3-pyqt5.qtsvg` .
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
@@ -13,16 +13,16 @@ You can also install pyside from pip. If you want more stability, use PyQt5.
 
 #### Installing Dependencies for Archlinux
 ```
-     sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+     sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 #### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 ```
-     sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+     sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 #### Installing Dependencies for Fedora
 ```
-     sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools python3-psutil yt-dlp ffmpeg
+     sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 ### OPTIONAL DEPENDENCIES:
 #### If you use GTK+ desktop environments(Gnome, Cinammon, Mate, XFCE, Budgie, ...), we recommend you to install `adwaita-qt` package.This package help you to get a uniform look between persepolis and the other applications in your desktop environments.
@@ -48,7 +48,10 @@ In Fedora:
 ```
 to install
 ```
-     sudo python3 setup.py install
+     meson setup builddir
+     cd builddir
+     meson compile
+     sudo meson install
 ```
 to uninstall,
 ```
