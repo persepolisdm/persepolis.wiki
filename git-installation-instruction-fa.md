@@ -9,7 +9,7 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `python3-setuptools` , `sound-theme-freedesktop` , `python3-psutil` , `ffmpeg`, `yt-dlp`
+`aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `sound-theme-freedesktop` , `python3-psutil` , `ffmpeg`, `yt-dlp`
 
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
@@ -24,7 +24,7 @@
 <div dir="ltr">
 
 ```
-    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle python-setuptools sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -35,7 +35,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle python3-setuptools python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 
@@ -48,7 +48,7 @@
 <div dir="ltr">
 
 ```
-    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle python3-setuptools python3-psutil yt-dlp ffmpeg
+    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -92,7 +92,10 @@ Fedora:
 <div dir="ltr">
 
 ```
-    sudo python3 setup.py install
+    meson setup builddir
+    cd builddir
+    meson compile
+    sudo meson install
 ```
 
 <div dir="rtl">
