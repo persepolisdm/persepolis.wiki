@@ -53,6 +53,8 @@ to install
      meson compile
      sudo meson install
 ```
+If you want to package persepolis for a distribution and you are not familiar with meson, Please checkout this [link](https://wiki.archlinux.org/title/Meson_package_guidelines#build()). you can also checkout our [AUR package](https://aur.archlinux.org/packages/persepolis-git). Please feel free to open an issue for more help :) .
+
 to uninstall,
 ```
     sudo python3 uninstall.py
