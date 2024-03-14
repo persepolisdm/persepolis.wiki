@@ -4,7 +4,7 @@
 
 ![](https://raw.githubusercontent.com/persepolisdm/persepolisdm.github.io/d47dca1e658b30bde31c3df3e3df46b6b9c1f3d5/img/screen/mac_can't_be_opened.png)
 
-اگر در اجرای فایل با پیغام`"Persepolis Download Manager.app" is damaged and can't be opened. You should move it to the Trash` مواجه شدید می‌توانید از دستور زیر در ترمینال استفاده کنید و پس از اجرای دستور سیستم عامل خود را ریستارت کنید:
+اگر در اجرای فایل با پیغام `"Persepolis Download Manager.app" is damaged and can't be opened. You should move it to the Trash` مواجه شدید می‌توانید از دستور زیر در ترمینال استفاده کنید و پس از اجرای دستور سیستم عامل خود را ریستارت کنید:
 
 `sudo spctl --master-disable`
 
