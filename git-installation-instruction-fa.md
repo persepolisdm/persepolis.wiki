@@ -9,8 +9,7 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`aria2` , `libnotify-bin` , `python 3` , `pyqt5` , `qt5-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `sound-theme-freedesktop` , `python3-psutil` , `ffmpeg`, `yt-dlp`
-
+`aria2` , `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
 ### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. البته اگر پایداری برای شما اهمیت دارد از `PyQt5` استفاده کنید.
@@ -48,7 +47,7 @@
 <div dir="ltr">
 
 ```
-    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-qt5 qt5-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
+    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -62,7 +61,7 @@
 
 Arch:
 
-      yaourt -S adwaita-qt5
+      yay -S qadwaitadecorations-qt6
 
 Debian,Ubuntu, Mint ,... :
  
@@ -99,7 +98,11 @@ Fedora:
 ```
 
 <div dir="rtl">
+اگر میخواهید از پرسپولیس برای یک توزیع بسته بسازید و با مسون آشنایی ندارید، لینک زیر به شما کمک می‌کند:
+<div dir="ltr">
+https://wiki.archlinux.org/title/Meson_package_guidelines#build()
 
+<div dir="rtl">
 برای خارج کردن از نصب
 
 <div dir="ltr">
