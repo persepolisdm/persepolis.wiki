@@ -2,9 +2,19 @@
 
 برای نصب پرسپولیس رو مک ابتدا وارد این [لینک](https://github.com/persepolisdm/persepolis/releases) شوید و بسته dmg را دانلود کنید و از حالت فشرده خارج کنید و بعد از خروج از حالت فشرده فایل  Persepolis Download Manager.app را حتما به پوشه Application در سیستم عامل خود انتقال دهید.
 
+اگر در اجرای فایل با پیغام`"Persepolis Download Manager.app" is damaged and can't be opened. You should move it to the Trash` مواجه شدید می‌توانید از دستور زیر در ترمینال استفاده کنید و پس از اجرای دستور سیستم عامل خود را ریستارت کنید:
+
+`sudo spctl --master-disable`
+
+دستور بالا باعث می‌شود در تنظیمات در بخش حریم خصوصی جدا از نصب از اپ استور و توسعه دهندگان تایید شده توسط اپل بخش جدید با عنوان نصب از هر مکانی اضافه شود.
+
+
+
+با انتخاب گزینه نصب از هرمکانی پرسپولیس به درستی در سیستم عالم شما اجرا می‌شود و می توانید از آن استفاده کنید.
+
 اگر کاربر [brew](https://brew.sh/) هستید میتواید پرسپولیس را با این دستور نصب کنید:
 
-‍‍‍`brew cask install persepolis-download-manager`
+‍‍‍`brew install persepolis-download-manager`
 
 پیش از نصب از بروز بودن brew اطمینان حاصل کنید.
 
