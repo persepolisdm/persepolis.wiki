@@ -43,7 +43,7 @@
 * [How can I translate persepolis](translators-guide)
 
 ## The Team
-* [Alireza Amirsamimi](https://github.com/alireza-amirsamimi) - [Email](mailto:alireza.amirsamimi@ubuntu.ir?Subject=Github-Persepolis)
+* [Alireza Amirsamimi](https://github.com/alireza-amirsamimi) - [Email](mailto:alireza.amirsamimi@gmail.com?Subject=Github-Persepolis)
 * [Mohammadreza Abdollahzadeh](https://github.com/morealaz) - [Email](mailto:morealaz@gmail.com?Subject=Github-Persepolis)
 * [Mostafa Asadi](https://github.com/mostafaasadi) - [Email](mailto:mostafaasadi73@gmail.com?Subject=Github-Persepolis)
 * [MohammadAmin Vahedinia](https://github.com/Mr0Null) - [Email](mailto:mohammadamin@beeit.ir?Subject=Github-Persepolis)
