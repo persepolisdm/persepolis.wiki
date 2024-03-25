@@ -9,13 +9,21 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`aria2` , `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
+`aria2` , `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `gost`, `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
-### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. البته اگر پایداری برای شما اهمیت دارد از `PyQt5` استفاده کنید.
+### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. 
 ### اگر در توزیع شما `pyside6` وجود دارد به جای بسته های `pyqt5` و `qt5-svg` 
 ### از `pyside6` و `qt6-svg` استفاده کنید. 
-### `pyside6` را میتوانید از pip هم نصب کنید.
+### 
+
+اگر `yt-dlp` یا `pyside6` در مخازن توزیع شما موجود نبود میتوانید  به وسیله pip آن را نصب کنید.
+
+### پیش نیازهای اختیاری
+بسته‌های ffmpeg و yt-dlp و gost پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
+بسته‌های ffmpeg و yt-dlp برای قابلیت دانلود ویدیو از یوتیوب و ... هستند. برای آشنایی با شیوه استفاده از این قابلیت، این لینک را ببینید.
+بسته gost برای پشتیبانی پرسپولیس از socks5 است.
+
 
 #### کد نصب پیش نیازها در آرچ لینوکس
 
@@ -23,7 +31,7 @@
 <div dir="ltr">
 
 ```
-    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil gost yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -34,7 +42,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle gost meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 
@@ -51,8 +59,9 @@
 ```
 
 <div dir="rtl">
-
-### پیش نیازهای اختیاری
+بسته gost در مخازن فدورا موجود نیست. البته همانطور که گفته شد این بسته پیش‌نیاز اختیاری است. اگر کاربر فدورا هستید و میخواهید این بسته را نصب کنید می‌توانید از بسته‌های بیلد شده gost استفاده کنید. برای دانلود این لینک را ببینید. بعد ا دانلود بسته مناسب سیستم خودتان و دادن قابلیت اجرایی به آن، یک اسکریپت بش یا ... در زیر شاخه /usr/bin یا /usr/local/bin که بتواند gost را راه‌اندازی کند.
+نام اسکریپت شما باید gost باشد.
+### پیش نیازهای اختیاری دیگر
 
 اگر از میزکار هایی که با GTK+ نوشته شده اند(مثل گنوم ، سینامون، ایکس اف سی ای، ماتای، باجی و ...) استفاده میکنید، بهتر است این بسته را هم نصب کنید تا پرسپولیس ظاهر هماهنگ تری با میزکار شما داشته باشد:
 
@@ -115,14 +124,6 @@ https://wiki.archlinux.org/title/Meson_package_guidelines#build()
 <div dir="rtl">
 اگر قبلا نسخه‌هاس ۲ یا ۳ پرسپولیس را نصب کردید و میخواهید نسخه ۴ را نصب کنید لطفا پیش از نصب نسخه جدید، اسکریپت `uninstall` را اجرا کنید.
 
-اگر `yt-dlp`  در مخازن توزیع شما موجود نبود میتوانید از این راه آن را نصب کنید.
-
-<div dir="ltr">
-
-```
-   python3 -m pip install -U yt-dlp
-   
-```
 
 
 
