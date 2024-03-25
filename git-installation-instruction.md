@@ -11,8 +11,8 @@ In some disributions you must install `python3-pyqt5.qtsvg`.
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
 You can also install pyside and yt-dlp from pip.
 
-###OPTIONAL DEPENDENCIES
-1- yt-dlp and ffmpeg are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this link please.
+### OPTIONAL DEPENDENCIES
+1- yt-dlp and ffmpeg are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
 
 2- gost for socks5 support.
 
@@ -32,7 +32,7 @@ You can also install pyside and yt-dlp from pip.
      sudo dnf install aria2 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 gost is not available in fedora repository and it's optional dependency for persepolis. If you want "socks5" support, you can install it yourself.
-Download gost's build file from this link. make it executable. make a bash or ... script for running gost. rename the script to "gost".
+Download gost's build file from this [link](https://github.com/ginuerzh/gost/releases). make it executable. create a bash or ... script for running gost. rename the script to "gost".
 Move gost script to /usr/bin or /usr/local/bin. so persepolis can find it.
 
 ### another optinal dependencies:
