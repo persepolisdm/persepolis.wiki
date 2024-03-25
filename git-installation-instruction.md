@@ -32,7 +32,7 @@ You can also install pyside and yt-dlp from pip.
      sudo dnf install aria2 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 gost is not available in fedora repository and it's optional dependency for persepolis. If you want "socks5" support, you can install it yourself.
-Download gost's build file from this [link](https://github.com/ginuerzh/gost/releases). make it executable. create a bash or ... script for running gost. rename the script to "gost".
+Download gost's build file from this [link](https://github.com/ginuerzh/gost/releases). make it executable. create a bash or ... script for running gost. rename the script to "gost". make it executable.
 Move gost script to /usr/bin or /usr/local/bin. so persepolis can find it.
 
 ### another optinal dependencies:
