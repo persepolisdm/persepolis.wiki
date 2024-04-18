@@ -33,7 +33,7 @@ You can also install pyside and yt-dlp from pip.
 ```
 
 
-### Installing sthp or gost for socks5 support.
+### Installing sthp or gost for socks5 support
 gost is available in ArchLinux and Debian repositories but It's not available in fedora or ... repositories. If you want "socks5" support, you must install gost or sthp.
 Please execute this commands line by line in terminal for installing sthp.
 
