@@ -14,7 +14,7 @@ You can also install pyside and yt-dlp from pip.
 ### OPTIONAL DEPENDENCIES
 1- yt-dlp and ffmpeg are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
 
-2- gost or [sthp](https://github.com/KaranGauswami/socks-to-http-proxy) for socks5 support.
+2- [gost](https://github.com/ginuerzh/gost/tree/master) or [sthp](https://github.com/KaranGauswami/socks-to-http-proxy) for socks5 support.
 
 
 
