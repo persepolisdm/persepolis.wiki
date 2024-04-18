@@ -31,10 +31,11 @@ You can also install pyside and yt-dlp from pip.
 ```
      sudo dnf install aria2 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
-gost or sthp are not available in fedora or ... repository. They are optional dependency for persepolis. If you want "socks5" support, you can install one of them.
 
-### Installing sthp on linux distributions.
-please execute this commands line by line in terminal.
+
+### Installing sthp or gost for socks5 support.
+gost is available in ArchLinux and Debian repositories but It's not available in fedora or ... repositories. If you want "socks5" support, you must install gost or sthp.
+Please execute this commands line by line in terminal for installing sthp.
 
 ```
 cd /tmp
@@ -42,6 +43,12 @@ aria2c -o 'sthp' 'https://github.com/KaranGauswami/socks-to-http-proxy/releases/
 chmod +x ./sthp
 sudo cp '/sthp' '/usr/local/bin/'
 
+```
+
+test sthp with this command:
+
+```
+sthp -V
 ```
 
 ### another optinal dependencies:
