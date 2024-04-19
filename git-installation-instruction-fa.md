@@ -20,9 +20,9 @@
 اگر `yt-dlp` یا `pyside6` در مخازن توزیع شما موجود نبود میتوانید  به وسیله pip آن را نصب کنید.
 
 ### پیش نیازهای اختیاری
-بسته‌های ffmpeg و yt-dlp و gost پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
+بسته‌های ffmpeg و yt-dlp و sthp و gost  پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
 بسته‌های ffmpeg و yt-dlp برای قابلیت دانلود ویدیو از یوتیوب و ... هستند. برای آشنایی با شیوه استفاده از این قابلیت، این [لینک](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube-fa) را ببینید.
-برای پشتیبانی از socks5 باید برنامه gost یا sthp را نصب کنید
+برای پشتیبانی از socks5 باید برنامه gost یا sthp .را نصب کنید
 
 
 #### کد نصب پیش نیازها در آرچ لینوکس
@@ -42,7 +42,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle gost meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 
@@ -62,7 +62,7 @@
 
 #### نصب gost یا sthp برای پشتبانی از socks5
 
-gost در مخازن رسمی دبین و آرچ‌لینوکس موجود است. ولی در مخازن فدورا و ... موجود نیست. اگر به قابلیت socks5 احتیاج دارید باید یکی از برنامه‌های gost یا sthp را روی سیستم خود نصب کنید.
+gost در مخازن رسمی آرچ‌لینوکس موجود است. ولی در مخازن فدورا و دبین و ... موجود نیست. اگر به قابلیت socks5 احتیاج دارید باید یکی از برنامه‌های gost یا sthp را روی سیستم خود نصب کنید.
 
 برای نصب sthp این دستورات را خط به خط در ترمینال اجرا کنید:
 
@@ -87,6 +87,7 @@ gost در مخازن رسمی دبین و آرچ‌لینوکس موجود اس�
 
 <div dir="rtl">
 
+برای نصب gost می‌توانید از [snapcraft](https://snapcraft.io/gost) استفاده کنید.
 
 ### پیش نیازهای اختیاری دیگر
 
