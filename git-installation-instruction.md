@@ -12,9 +12,9 @@ Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your dis
 You can also install pyside and yt-dlp from pip.
 
 ### OPTIONAL DEPENDENCIES
-1- yt-dlp and ffmpeg are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
+1- **yt-dlp and ffmpeg** are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
 
-2- [gost](https://github.com/ginuerzh/gost/tree/master) or [sthp](https://github.com/KaranGauswami/socks-to-http-proxy) for socks5 support.
+2- **[gost](https://github.com/ginuerzh/gost/tree/master) or [sthp](https://github.com/KaranGauswami/socks-to-http-proxy)** for socks5 support.
 
 
 
@@ -24,7 +24,7 @@ You can also install pyside and yt-dlp from pip.
 ```
 #### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 ```
-     sudo apt-get install aria2 gost sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+     sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 #### Installing Dependencies for Fedora
@@ -34,7 +34,7 @@ You can also install pyside and yt-dlp from pip.
 
 
 ### Installing sthp or gost for socks5 support
-gost is available in ArchLinux and Debian repositories but It's not available in fedora or ... repositories. If you want "socks5" support, you must install gost or sthp.
+gost is available in ArchLinux repositories but It's not available in fedora or  debian ... repositories. If you want "socks5" support, you must install gost or sthp.
 Please execute this commands line by line in terminal for installing sthp.
 
 ```
@@ -50,6 +50,7 @@ test sthp with this command:
 ```
 sthp -V
 ```
+You can install gost with [snapcraft](https://snapcraft.io/gost).
 
 ### another optinal dependencies:
 #### If you use GTK+ desktop environments(Gnome, Cinammon, Mate, XFCE, Budgie, ...), we recommend you to install `adwaita-qt` package.This package help you to get a uniform look between persepolis and the other applications in your desktop environments.
