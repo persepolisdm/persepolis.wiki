@@ -11,14 +11,14 @@ In some disributions you must install `python3-pyqt5.qtsvg`.
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
 You can also install pyside and yt-dlp from pip.
 
-### OPTIONAL DEPENDENCIES
+#### OPTIONAL DEPENDENCIES
 1- **yt-dlp and ffmpeg** are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
 
 2- **[gost](https://github.com/ginuerzh/gost/tree/master) or [sthp](https://github.com/KaranGauswami/socks-to-http-proxy)** for socks5 support.
 
 
 
-#### Installing Dependencies for Archlinux
+### Installing Dependencies for Archlinux
 ```
      sudo pacman -S aria2 gost libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
