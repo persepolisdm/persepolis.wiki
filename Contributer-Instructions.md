@@ -8,7 +8,7 @@ Please add comments to your codes and ... :)
 We prefer longer but  **MORE CLEAR** codes!
 
 3- Try to use [PEP 8 style guide for python codes](https://www.python.org/dev/peps/pep-0008/).
-But don't bother your self! take it easy 😄.
+Please checkout [.pep8 file](https://github.com/persepolisdm/persepolis/blob/master/.pep8).
 
 We use [camelCase method](https://en.wikipedia.org/wiki/Camel_case) for naming functions and methods. 
 
@@ -59,7 +59,7 @@ See setPersepolisColorScheme method. add your color scheme to the method. Please
 6- Select preferences from edit menu.Select Fusion style. Select your color scheme. Restart persepolis.
 
 ## I want to add new sites to "Video Finder"
-Persepolis uses [youtube-dl](https://github.com/rg3/youtube-dl) for finding media files. So video finder [supported sites](https://rg3.github.io/youtube-dl/supportedsites.html) is related to youtube-dl, not persepolis!
+Persepolis uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) for finding media files. So video finder [supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) is related to yt-dlp, not persepolis!
 [Persepolis web extensions](https://github.com/persepolisdm/persepolis/wiki/Home-en#extensions) detects youtube links automatically and you can send them to persepolis's video finder with a simple write-click in your browser.
 If you want add your favorite site, see "supported_sites_list" list in this [file](https://github.com/persepolisdm/persepolis/blob/master/persepolis/scripts/mainwindow.py). 
 
