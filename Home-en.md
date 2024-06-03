@@ -27,6 +27,7 @@
 * [Firefox Integration](Firefox-Flashgot-Plugin)
 * [Google Chrome and Chromium and vivaldi Integration](Chrome-Extension)
 * [Opera Integration](Opera)
+* [How to use persepolis browser extension?](How-to-use-persepolis-browser-extension-en)
 
 ## FAQ
 * [How to use tor and SOCKS proxy with Persepolis](https://github.com/persepolisdm/persepolis/wiki/git-installation-instruction#installing-sthp-or-gost-for-socks5-support)
