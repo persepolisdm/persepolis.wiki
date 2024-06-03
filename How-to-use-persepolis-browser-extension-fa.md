@@ -1,3 +1,5 @@
+<div dir="rtl"> 
+
 ۱- افزونه مرورگر پرسپولیس را روی مرورگر دلخواه خود نصب کنید. برای اطلاعات بیشتر این [لینک](https://github.com/persepolisdm/persepolis/wiki/home-fa#%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87-%D9%87%D8%A7) را ببیند.
 
 ۲- پرسپولیس را ببندید و دوباره باز کنید.
@@ -6,7 +8,7 @@
 
 ![Screenshot_%Y%M%D_%H%m%S](https://github.com/persepolisdm/persepolis/assets/7452500/2f3916c9-73d8-40ec-a87d-53475afaa056)
 
-۴- روی لینک دلخواه راست کلیک کنید. بعد از باز شدن منو گزینه "Download with Persepolis" را انتخاب کنید. شما همچنان می‌توان با چپ کلیک روی لینک دانلود به شکل معمول دانلود را آغاز کنید.
+۴- روی لینک دلخواه راست کلیک کنید. بعد از باز شدن منو گزینه "Download with Persepolis" را انتخاب کنید. همچنین شما می‌توانید با چپ کلیک روی لینک دانلود به شکل معمول دانلود را آغاز کنید.
 
 ![Screenshot_%Y%M%D_%H%m%S](https://github.com/persepolisdm/persepolis/assets/7452500/50b75581-b719-4671-82e2-caf311b7180f)
 
