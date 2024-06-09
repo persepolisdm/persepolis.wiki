@@ -21,15 +21,3 @@ If you are [scoop](https://scoop.sh/) user:
 scoop bucket add extras
 scoop install persepolis
 ```
-
-If you are [Chcolatey](https://chocolatey.org/packages/persepolis) user:
-
-```
- choco install persepolis
-```
-
-If you are [AppGet](https://appget.net/packages/i/persepolis) user:
-
-```
- appget install persepolis
-```

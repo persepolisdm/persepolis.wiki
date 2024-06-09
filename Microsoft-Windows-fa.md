@@ -30,25 +30,3 @@ scoop bucket add extras
 scoop install persepolis
 
 ```
-
-<div dir="rtl">
-
-اگر کاربر [Chcolatey](https://chocolatey.org/packages/persepolis) هستید:
-
-
-<div dir="ltr">
-
-```
- choco install persepolis
-```
-
-<div dir="rtl">
-
-اگر کاربر [AppGet](https://appget.net/packages/i/persepolis) هستید:
-
-
-<div dir="ltr">
-
-```
- appget install persepolis
-```
