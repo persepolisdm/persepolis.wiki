@@ -11,6 +11,8 @@ Or as usual, Left-click on the link to start the download.
 
 ![Screenshot_%Y%M%D_%H%m%S](https://github.com/persepolisdm/persepolis/assets/7452500/50b75581-b719-4671-82e2-caf311b7180f)
 
+### Troubleshooting
+If you are using Firefox and the extension does not work for you after the above steps, follow the steps mentioned in this [issue](https://github.com/persepolisdm/Persepolis-WebExtension/issues/62#issuecomment-2131300301).
 
 **5.** To download multiple links, highlight all the desired links. Then right click. After opening the menu, select the "Download selected links with Persepolis" option.
 
