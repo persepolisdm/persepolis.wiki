@@ -9,7 +9,7 @@
 ![ScreenShot](https://persepolisdm.github.io/img/screen/windows_firewall.jpg)
 
 ### Winget
-Persepolis is also available on [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/). You can install persepolis with this commands:
+Persepolis is also available on [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/). You can install persepolis with this command:
 
 `winget install PersepolisDownloadManager.Persepolis`
 
