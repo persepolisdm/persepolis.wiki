@@ -10,8 +10,17 @@
 
 حتما باید بر روی allow access کلیک کنید.
 
+### Winget
+پرسپولیس در [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) هم موجود است. برای نصب پرسپولیس این دستور را اجرا کنید:
 
+`winget install PersepolisDownloadManager.Persepolis`
 
+برای بروزرسانی:
+
+`winget upgrade PersepolisDownloadManager.Persepolis
+`
+
+### خودتان بیلد کنید!
 در حالت معمول نیازی ندارید خودتان بسته نصب پرسپولیس را بسازید و میتوانید از راهنمایی که ذکر شد برای نصب استفاده کنید. ولی اگر خودتان به هر دلیلی دوست دارید  بسته نصب پرسپولیس را درست کنید این [راهنما](https://github.com/persepolisdm/persepolis-windows-package-build) را مطالعه کنید.
 
 
