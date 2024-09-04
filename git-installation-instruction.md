@@ -5,7 +5,7 @@ any reason follow this instructions .
 ## Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
-You must have `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`  installed.
+You must have `python3-urllib3` , `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`  installed.
 In some disributions you must install `python3-pyqt5.qtsvg`.
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
@@ -16,16 +16,16 @@ You can also install pyside and yt-dlp from pip.
 
 ### Installing Dependencies for Archlinux
 ```
-     sudo pacman -S libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+     sudo pacman -S python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 ### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
 ```
-     sudo apt-get install sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+     sudo apt-get install python3-urllib3 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 ### Installing Dependencies for Fedora
 ```
-     sudo dnf install sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
+     sudo dnf install python3-urllib3 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 
 
