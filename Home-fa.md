@@ -35,7 +35,6 @@
 * [چگونه از افزونه مرورگر پرسپولیس استفاده کنیم؟](How-to-use-persepolis-browser-extension-fa)
 
 ## سوالات رایج
-* [چگونه از پروکسی های ساکس در پرسپولیس استفاده کنیم؟](https://github.com/persepolisdm/persepolis/wiki/git-installation-instruction-fa#%D9%86%D8%B5%D8%A8-gost-%DB%8C%D8%A7-sthp-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-socks5)
 * [چگونه با پرسپولیس دانلودهای خود را زمانبندی کنیم؟](How-to-create-queue-fa)
 * [چگونه صف دانلود بسازیم؟](How-to-create-queue-fa)
 * [چگونه تم پرسپولیس را تغییر دهیم؟](How-to-change-Persepolis-theme-fa)
