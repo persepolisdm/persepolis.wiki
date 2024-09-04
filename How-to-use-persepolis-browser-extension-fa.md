@@ -12,6 +12,8 @@
 
 ![Screenshot_%Y%M%D_%H%m%S](https://github.com/persepolisdm/persepolis/assets/7452500/50b75581-b719-4671-82e2-caf311b7180f)
 
+### رفع اشکال
+اگر از فایرفاکس استفاده می‌کنید و بعد از اجرای مراحلی قبلی افزونه برای شما کار نمی‌کند، مراحلی که در [اینجا](https://github.com/persepolisdm/Persepolis-WebExtension/issues/62#issuecomment-2131300301) گفته شده را انجام دهید.
 
 **۵-** برای دانلود چند لینک، لینک‌های مورد نظر را هایلایت کنید. بعد از راست کلیک کردن و باز شدن منو گزینه "Download selected links with Persepolis" را انتخاب کنید.
 
