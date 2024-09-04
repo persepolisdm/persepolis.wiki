@@ -9,7 +9,7 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`aria2` , `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `gost`, `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
+`libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
 ### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. 
@@ -22,8 +22,6 @@
 ### پیش نیازهای اختیاری
 بسته‌های ffmpeg و yt-dlp و sthp و gost  پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
 بسته‌های ffmpeg و yt-dlp برای قابلیت دانلود ویدیو از یوتیوب و ... هستند. برای آشنایی با شیوه استفاده از این قابلیت، این [لینک](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube-fa) را ببینید.
-برای پشتیبانی از socks5 باید برنامه gost یا sthp .را نصب کنید
-
 
 #### کد نصب پیش نیازها در آرچ لینوکس
 
@@ -31,7 +29,7 @@
 <div dir="ltr">
 
 ```
-    sudo pacman -S aria2 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil gost yt-dlp ffmpeg
+    sudo pacman -S libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -42,7 +40,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install aria2 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+    sudo apt-get install sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
 
 
@@ -55,39 +53,9 @@
 <div dir="ltr">
 
 ```
-    sudo dnf install aria2 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
+    sudo dnf install sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 
-<div dir="rtl">
-
-#### نصب gost یا sthp برای پشتبانی از socks5
-
-gost در مخازن رسمی آرچ‌لینوکس موجود است. ولی در مخازن فدورا و دبین و ... موجود نیست. اگر به قابلیت socks5 احتیاج دارید باید یکی از برنامه‌های gost یا sthp را روی سیستم خود نصب کنید.
-
-برای نصب sthp این دستورات را خط به خط در ترمینال اجرا کنید:
-
-<div dir="ltr">
-
-```
-    cd /tmp
-    aria2c -o 'sthp' 'https://github.com/KaranGauswami/socks-to-http-proxy/releases/download/v0.4.0/sthp-linux'
-    chmod +x ./sthp
-    sudo cp '/sthp' '/usr/local/bin/'
-
-```
-<div dir="rtl">
-
-برای اینکه ببینید عملیات نصب موفقیت‌آمیز بوده یا نه این دستور را در ترمینال اجرا کنید:
-
-<div dir="ltr">
-
-```
-    sthp -V
-```
-
-<div dir="rtl">
-
-برای نصب gost می‌توانید از [snapcraft](https://snapcraft.io/gost) استفاده کنید.
 
 ### پیش نیازهای اختیاری دیگر
 
