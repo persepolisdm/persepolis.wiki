@@ -30,7 +30,6 @@
 * [How to use persepolis browser extension?](How-to-use-persepolis-browser-extension-en)
 
 ## FAQ
-* [How to use tor and SOCKS proxy with Persepolis](https://github.com/persepolisdm/persepolis/wiki/git-installation-instruction#installing-sthp-or-gost-for-socks5-support)
 * [How to schedule my downloads](How-to-create-queue)
 * [How to create download queue](How-to-create-queue)
 * [How to change Persepolis theme](How-to-change-Persepolis-theme)
