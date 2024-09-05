@@ -19,6 +19,7 @@ You can also install pyside and yt-dlp from pip.
      sudo pacman -S python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 ### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
+ If you are a Debian sid user, you can install package libpyside6-py3-6.6 instead of package python3-pyqt5.
 ```
      sudo apt-get install python3-urllib3 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
 ```
