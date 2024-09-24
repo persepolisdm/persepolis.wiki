@@ -9,7 +9,7 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`libnotify-bin` , `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
+`libnotify-bin` , `python3-pysocks` `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
 ### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. 
@@ -29,7 +29,7 @@
 <div dir="ltr">
 
 ```
-    sudo pacman -S python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+    sudo pacman -S python-pysocks python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
 ```
 
 <div dir="rtl">
@@ -53,7 +53,7 @@
 <div dir="ltr">
 
 ```
-    sudo dnf install python3-urllib3 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
+    sudo dnf install python3-pysocks python3-urllib3 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
 ```
 
 
