@@ -5,7 +5,7 @@
  * [Ubuntu based OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](Ubuntu-installation-instruction)
  * [Debian based OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian-installation-instruction)
  * [Fedora](Fedora-Installer)
- * [OpenSuse](https://software.opensuse.org/download.html?project=home%3Ahayyan71&package=persepolis)
+ * [OpenSuse](Open-suse-Installer)
  * [Gentoo](Gentoo-Installer)
  * [Nixos](Nixos-Installer)
  * [Other Linux distributions](other-linux-distributions)
