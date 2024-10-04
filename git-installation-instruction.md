@@ -35,7 +35,7 @@ You can also install pyside and yt-dlp from pip.
 
 In ArchLinux:
 
-      yay -S qadwaitadecorations-qt6
+      yay -S adwaita-qt6
 
 In Debian,Ubuntu, Mint ,...(This package may not be available in old distributions) : 
 

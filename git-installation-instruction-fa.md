@@ -66,7 +66,7 @@
 
 Arch:
 
-      yay -S qadwaitadecorations-qt6
+      yay -S adwaita-qt6
 
 Debian,Ubuntu, Mint ,... :
  
