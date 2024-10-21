@@ -43,7 +43,7 @@ In Debian,Ubuntu, Mint ,...(This package may not be available in old distributio
 
 In Fedora:
 
-      sudo dnf install adwaita-qt
+      sudo dnf install adwaita-qt6
 
 ---------------------------------------------
 

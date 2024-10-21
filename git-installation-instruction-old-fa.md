@@ -106,7 +106,7 @@ Debian,Ubuntu, Mint ,... :
 
 Fedora:
 
-      sudo dnf install adwaita-qt
+      sudo dnf install adwaita-qt6
 
 
 <div dir="rtl">
