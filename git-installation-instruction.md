@@ -5,7 +5,7 @@ any reason follow this instructions .
 ## Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
-You must have `python3-pysocks` , `python3-urllib3` , `libnotify-bin` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`  installed.
+You must have `python3-pysocks` , `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, 'python3-dasbus'  installed.
 In some disributions you must install `python3-pyqt5.qtsvg`.
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
@@ -13,20 +13,26 @@ You can also install pyside and yt-dlp from pip.
 
 #### OPTIONAL DEPENDENCIES
 **yt-dlp and ffmpeg** are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
+ffmpeg is used for playing notifications and It's just an optional dependency.
+python3-dasbus is used for showing desktop notification messages and It is an optional dependency.
+
+**Conclusion**
+
+**All three dependency packages are optional and it is not a problem if they are not installed.**
 
 ### Installing Dependencies for Archlinux
 ```
-     sudo pacman -S python-pysocks python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+     sudo pacman -S python-pysocks python-urllib3 pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg python-dasbus
 ```
 ### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
  If you are a Debian sid user, you can install package libpyside6-py3-6.6 instead of package python3-pyqt5.
 ```
-     sudo apt-get install python3-urllib3 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+     sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
 
 ### Installing Dependencies for Fedora
 ```
-     sudo dnf install python3-pysocks python3-urllib3 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
+     sudo dnf install python3-pysocks python3-urllib3 sound-theme-freedesktop python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus
 ```
 
 
