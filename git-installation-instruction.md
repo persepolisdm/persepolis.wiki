@@ -5,16 +5,16 @@ any reason follow this instructions .
 ## Linux
 
 ### Before running install file make sure that all dependencies are installed on your system!
-You must have `python3-pysocks` , `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, 'python3-dasbus'  installed.
+You must have `python3-pysocks` , `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, ‍‍‍‍‍`python3-dasbus‍`  installed.
 In some disributions you must install `python3-pyqt5.qtsvg`.
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
 You can also install pyside and yt-dlp from pip.
 
 #### OPTIONAL DEPENDENCIES
-**yt-dlp and ffmpeg** are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
+**`yt-dlp` and `ffmpeg`** are used for downloading video from youtube and ... . How to use Persepolis video finder? checkout this [link](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube) please.
 ffmpeg is used for playing notifications and It's just an optional dependency.
-python3-dasbus is used for showing desktop notification messages and It is an optional dependency.
+`python3-dasbus` is used for showing desktop notification messages and It is an optional dependency.
 
 **Conclusion**
 
