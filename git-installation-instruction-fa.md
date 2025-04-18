@@ -9,7 +9,7 @@
 قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
 
 
-`libnotify-bin` , `python3-pysocks` `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`
+ `python3-pysocks` `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, `python3-dasbus`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 
 ### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. 
@@ -20,9 +20,10 @@
 اگر `yt-dlp` یا `pyside6` در مخازن توزیع شما موجود نبود میتوانید  به وسیله pip آن را نصب کنید.
 
 ### پیش نیازهای اختیاری
-بسته‌های ffmpeg و yt-dlp   پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
+بسته‌های `ffmpeg` و `yt-dlp`   پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
 بسته‌های ffmpeg و yt-dlp برای قابلیت دانلود ویدیو از یوتیوب و ... هستند. برای آشنایی با شیوه استفاده از این قابلیت، این [لینک](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube-fa) را ببینید.
-
+`python3-dasbus` برای نشان دادن پیغام‌های هشدار و ... بر روی میزکار شماست و از پیش‌نیازهای اختیاری است. نصب بودن آن کمک می‌کند در میزکارهای گنوم و ... پیغام‌های هشدار بهتر نشان داده شوند.
+پس دقت کنید که پرسپولیس بدون این سه پیش‌نیاز هم بدون مشکل کار می‌کند.
 #### کد نصب پیش نیازها در آرچ لینوکس
 
 
