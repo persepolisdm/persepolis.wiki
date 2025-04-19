@@ -30,7 +30,7 @@
 <div dir="ltr">
 
 ```
-    sudo pacman -S python-pysocks python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg
+    sudo pacman -S python-pysocks python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg python-dasbus
 ```
 
 <div dir="rtl">
@@ -41,7 +41,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install python3-urllib3 sound-theme-freedesktop libnotify-bin python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg
+    sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
 
 
@@ -54,7 +54,7 @@
 <div dir="ltr">
 
 ```
-    sudo dnf install python3-pysocks python3-urllib3 sound-theme-freedesktop libnotify python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg
+    sudo dnf install python3-pysocks python3-urllib3 sound-theme-freedesktop python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus
 ```
 
 
