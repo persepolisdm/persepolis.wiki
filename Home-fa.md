@@ -29,7 +29,7 @@
 * [نصب با سورس](git-installation-instruction-fa)
 
 ## افزونه ها
-* [اتصال پرسپولیس به فایرفاکس](Firefox-Flashgot-Plugin-fa)
+* [اتصال پرسپولیس به فایرفاکس و لیبره ولف ](Firefox-Flashgot-Plugin-fa)
 * [اتصال پرسپولیس به کروم و کرومیوم و ویوالدی](Chrome-Extension-fa)
 * [اتصال پرسپولیس به اپرا](Opera-fa)
 * [چگونه از افزونه مرورگر پرسپولیس استفاده کنیم؟](How-to-use-persepolis-browser-extension-fa)
