@@ -24,7 +24,7 @@
 * [Installing from source](git-installation-instruction)
 
 ## Extensions
-* [Firefox Integration](Firefox-Flashgot-Plugin)
+* [Firefox and LibreWolf Integration](Firefox-Flashgot-Plugin)
 * [Google Chrome and Chromium and vivaldi Integration](Chrome-Extension)
 * [Opera Integration](Opera)
 * [How to use persepolis browser extension?](How-to-use-persepolis-browser-extension-en)
