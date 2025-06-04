@@ -25,7 +25,7 @@ ffmpeg is used for playing notifications and It's just an optional dependency.
      sudo pacman -S python-pysocks python-urllib3 pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg python-dasbus
 ```
 ### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
- If you are a Debian sid user, you can install Pyside6 (libpyside6-py3-6.6 or libpyside6-py3-6.7 or ...) instead of package python3-pyqt5.
+ If you are a Debian sid user, you can install Pyside6 (python3-pyside6) instead of package python3-pyqt5.
 ```
      sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
