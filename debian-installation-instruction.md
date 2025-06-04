@@ -1,9 +1,9 @@
 For debian based os (Debian , Raspbian , Deepin , KaliLinux , ... ) you can download deb file from (here)[https://github.com/persepolisdm/persepolis/releases] and install it yourself!
-or you can use our launchpad repository! 
+or you can use our [launchpad repository](https://launchpad.net/~persepolis/+archive/ubuntu/ppa)! 
 fisrt step you must add persepolis launchpad ppa (repository) to your apt source file :
 
 ```
-sudo echo "deb http://ppa.launchpad.net/persepolis/ppa/ubuntu xenial main #deb-src http://ppa.launchpad.net/persepolis/ppa/ubuntu xenial main " > /etc/apt/sources.list.d/persepolis-ppa.list
+echo "deb http://ppa.launchpad.net/persepolis/ppa/ubuntu plucky main #deb-src http://ppa.launchpad.net/persepolis/ppa/ubuntu plucky main" | sudo tee /etc/apt/sources.list.d/persepolis-ppa.list > /dev/null
 ```
 
 update os
