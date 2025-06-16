@@ -11,6 +11,7 @@
 
  `python3-pysocks` `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, `python3-dasbus`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
+اگر از PyQt5 استفاده می‌کنید، ‍‍`qt5-qtmultimedia` نیز باید نصب شود.
 
 ### پرسپولیس میتواند به جای `pyqt5` از `pyside6` استفاده کند که مدرن‌تر و جدیدتر است. 
 ### اگر در توزیع شما `pyside6` وجود دارد به جای بسته های `pyqt5` و `qt5-svg` 
@@ -41,7 +42,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
+    sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 qt5-qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
 
 

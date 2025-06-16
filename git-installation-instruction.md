@@ -7,6 +7,7 @@ any reason follow this instructions .
 ### Before running install file make sure that all dependencies are installed on your system!
 You must have `python3-pysocks` , `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, ‍‍‍‍‍`python3-dasbus‍`  installed.
 In some disributions you must install `python3-pyqt5.qtsvg`.
+If you use PyQt5 you must install `qt5-qtmultimedia` too.
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
 You can also install pyside and yt-dlp from pip.
@@ -27,7 +28,7 @@ ffmpeg is used for playing notifications and It's just an optional dependency.
 ### Installing Dependencies for Debian and Debian base distros (ubuntu, ... )
  If you are a Debian sid user, you can install Pyside6 (python3-pyside6) instead of package python3-pyqt5.
 ```
-     sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
+     sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 qt5-qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
 
 ### Installing Dependencies for Fedora
