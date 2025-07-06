@@ -11,8 +11,7 @@
  * [Other Linux distributions](other-linux-distributions)
 
 ### BSD
- * [FreeBSD](FreeBSD-Support)
- * [OpenBSD](OpenBSD-Support)
+ * [FreeBSD and GhostBSD](FreeBSD-Support)
 
 ### Mac OS
  * [Mac OS](MacOS-Installer)
