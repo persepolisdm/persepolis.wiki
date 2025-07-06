@@ -68,9 +68,9 @@ to install
 ```
 If you want to package persepolis for a distribution and you are not familiar with meson, Please checkout this [link](https://wiki.archlinux.org/title/Meson_package_guidelines#build()). you can also checkout our [AUR package](https://aur.archlinux.org/packages/persepolis-git). Please feel free to open an issue for more help :) .
 
-to uninstall,
+to uninstall, use uninstall.py script in persepolis repo.
 ```
-    sudo python3 uninstall.py
+    sudo python3 ./uninstall.py
 ```
 
 ### If you installed Persepolis 3.X or 2.X before and you want to install version 4.x, Please run uninstall.py script first. 
