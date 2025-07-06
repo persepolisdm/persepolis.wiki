@@ -6,4 +6,31 @@ You can easily find them in freebsd repository with `package search` command. As
 At the time of writing, the names of these packages are as follows:  
 `py311-requests`, `py311-pysocks`, `py311-urllib3`, `py311-setproctitle`, `py311-psutil`, `py311-yt-dlp`, `py311-pyside6`  
 
-In the next step, you need to install meson and ffmpeg. To make Persepolis more compatible with your desktop, it is highly recommended that you also install the breeze package.
+In the next step, you need to install meson and ffmpeg. To make Persepolis more compatible with your desktop, it is highly recommended that you also install the `plasma6-breeze` package. If you use GTK+ base desktop environments(Gnome, XFCE, Mate, ...) and you like adwaita theme, You can install `adwaita-qt6` package.
+
+## Conclusion
+Install this packages on your system:  
+
+```
+sudo pkg install py311-requests py311-pysocks py311-urllib3 py311-setproctitle py311-psutil py311-yt-dlp py311-pyside6 ffmpeg plasma6-breeze git
+```
+
+Then clone and install Persepolis:  
+  
+```
+     git clone "https://github.com/persepolisdm/persepolis.git" 
+     cd persepolis
+```
+to install
+```
+     meson setup builddir
+     cd builddir
+     meson compile
+     sudo meson install
+```
+If you want to package persepolis for a distribution and you are not familiar with meson, Please checkout this [link](https://wiki.archlinux.org/title/Meson_package_guidelines#build()). you can also checkout our [AUR package](https://aur.archlinux.org/packages/persepolis-git). Please feel free to open an issue for more help :) .
+
+to uninstall, use uninstall.py script in persepolis repo.
+```
+    sudo python3 ./uninstall.py
+```
