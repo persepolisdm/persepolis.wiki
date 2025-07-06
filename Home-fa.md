@@ -17,7 +17,6 @@
 
 ### خانواده BSD
  * [راهنمای نصب بر روی FreeBSD](FreeBSD-Support)
- * [راهنمای نصب بر روی OpenBSD](OpenBSD-Support)
 
 ### مکینتاش
  * [راهنمای نصب روی مکینتاش و ...](MacOS-Installer-fa)
