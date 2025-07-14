@@ -146,6 +146,10 @@ https://wiki.archlinux.org/title/Meson_package_guidelines#build()
 
 <div dir="rtl">
 
+## برای FreeBSD
+[این را مطالعه کنید](https://github.com/persepolisdm/persepolis/wiki/FreeBSD-Support)
+
+
 ## مایکروسافت ویندوز
 
 [این را مطالعه کنید](https://github.com/persepolisdm/persepolis-windows-package-build)
