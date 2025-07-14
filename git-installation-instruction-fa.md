@@ -125,6 +125,7 @@ Fedora:
 
 <div dir="rtl">
 اگر میخواهید از پرسپولیس برای یک توزیع بسته بسازید و با مسون آشنایی ندارید، لینک زیر به شما کمک می‌کند:
+
 <div dir="ltr">
 https://wiki.archlinux.org/title/Meson_package_guidelines#build()
 
