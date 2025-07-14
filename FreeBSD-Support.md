@@ -1,3 +1,5 @@
+Unfortunately, we don't have an official package for BSD, but if anyone is interested in maintaining Persepolis for BSD distributions, we would welcome it. Persepolis has been tested on GhostBSD and works fine.
+
 # Installing Persepolis on [FreeBSD](https://www.freebsd.org) and [GhostBSD](https://www.ghostbsd.org/)
 ## Install dependencies
 To install Persepolis you need to install this Python3 packages:  
