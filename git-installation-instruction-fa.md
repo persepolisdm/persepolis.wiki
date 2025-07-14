@@ -3,13 +3,13 @@
 ## لینوکس
 
 اگر از توزیع های معروفی مثل آرچ و فدورا و دبین و اوبونتو و اوپن سوزه استفاده میکنید ، توصیه میکنیم از شیوه های نصبی که در راهنما برای هر توزیع ذکر شده استفاده کنید.
-با نصب پرسپولیس از روی کد سورس شما آخرین تغییرات روی گیت هاب را نصب میکنید که ممکن است پایدار نباشد و برای آزمایش است.
+با نصب پرسپولیس از روی کد سورس شما آخرین تغییرات روی گیت هاب را نصب میکنید که ممکن است پایدار نباشد و برای آزمایش است. البته مراحل نصب پیچیده نیست.
 
 
-قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید.
+قبل از هر چیز از نصب بودن این بسته های پیش نیاز روی سیستم عامل خود مطمئن شوید. در ادامه مقاله نام هر کدام از این بسته‌ها در توزیع‌های معروف آمده است.
 
 
- `python3-pysocks` `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg`, `sound-theme-freedesktop` , `yt-dlp`, `python3-dasbus`
+ `python3-pysocks` `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg` , `yt-dlp`, `python3-dasbus`
 در بعضی توزیع ها بسته `python3-pyqt5.qtsvg` هم باید نصب شود.
 اگر از PyQt5 استفاده می‌کنید، ‍‍`qt5-qtmultimedia` نیز باید نصب شود.
 
@@ -24,40 +24,59 @@
 بسته‌های `ffmpeg` و `yt-dlp`   پیش‌نیازهای اختیاری هستند. یعنی اگر قابلیت‌هایی که در ادامه گفته می‌شود را نیاز دارید، آن‌ها را نصب کنید.
 بسته‌های ffmpeg و yt-dlp برای قابلیت دانلود ویدیو از یوتیوب و ... هستند. برای آشنایی با شیوه استفاده از این قابلیت، این [لینک](https://github.com/persepolisdm/persepolis/wiki/How-can-I-download-videos-from-youtube-fa) را ببینید.
 `python3-dasbus` برای نشان دادن پیغام‌های هشدار و ... بر روی میزکار شماست و از پیش‌نیازهای اختیاری است. نصب بودن آن کمک می‌کند در میزکارهای گنوم و ... پیغام‌های هشدار بهتر نشان داده شوند.
-پس دقت کنید که پرسپولیس بدون این سه پیش‌نیاز هم بدون مشکل کار می‌کند.
-#### کد نصب پیش نیازها در آرچ لینوکس
+نصب بسته `breeze` را بسیار توصیه می‌کنیم. نصب این بسته باعث می‌شود که در میزکارهای Qt و Gtk+ ظاهر برنامه به ظاهر بقیه برنامه‌های شما شبیه شود.
+پس دقت کنید که پرسپولیس بدون این چهار پیش‌نیاز هم بدون مشکل کار می‌کند.
+
+***
+
+### کد نصب پیش نیازها در آرچ لینوکس
 
 
 <div dir="ltr">
 
 ```
-    sudo pacman -S python-pysocks python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson sound-theme-freedesktop python-psutil yt-dlp ffmpeg python-dasbus
+    sudo pacman -S python-pysocks python-urllib3 libnotify pyside6 qt6-svg python-requests python-setproctitle meson python-psutil yt-dlp ffmpeg python-dasbus breeze
 ```
 
 <div dir="rtl">
 
-#### کد نصب پیش نیازها برای دبین و اوبونتو و ....
+***
 
-اگر کاربر دبین سید هستید، می‌توانید به جای بسته python3-pyqt5 بسته Pyside6 (python3-pyside6) را نصب کنید.
+### کد نصب پیش نیازها برای دبین و اوبونتو و ....
+#### برای دبین تستینگ (trixie) و نسخه‌های جدیدتر دبین - برای اوبونتو ۲۴.۱۰ و نسخه‌های جدیدتر اوبونتو
+
 <div dir="ltr">
 
 ```
-    sudo apt-get install python3-urllib3 sound-theme-freedesktop python3-pyqt5 libqt5svg5 qt5-qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
+    sudo apt-get install python3-urllib3 pyside6 qt6-svg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus breeze
+```
+<div dir="rtl">
+
+#### برای نسخه‌های قدیمی‌تر دبین و اوبونتو
+
+<div dir="ltr">
+
+```
+    sudo apt-get install python3-urllib3 python3-pyqt5 libqt5svg5 qt5-qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
 
+***
 
 <div dir="rtl">
 
 
-#### کد نصب پیش نیازها در فدورا
+### کد نصب پیش نیازها در فدورا
 
 
 <div dir="ltr">
 
 ```
-    sudo dnf install python3-pysocks python3-urllib3 sound-theme-freedesktop python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus
+    sudo dnf install python3-pysocks python3-urllib3 python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus plasma-breeze
 ```
 
+<div dir="rtl">
+
+***
 
 ### پیش نیازهای اختیاری دیگر
 
