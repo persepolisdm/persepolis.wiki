@@ -91,7 +91,7 @@ to uninstall, use uninstall.py script in persepolis repo.
 
 ### If you installed Persepolis 3.X or 2.X before and you want to install version 4.x, Please run uninstall.py script first. 
 
-## FreeBsd
+## FreeBSD
 Read [this](https://github.com/persepolisdm/persepolis/wiki/FreeBSD-Support)
 
 ## Windows
