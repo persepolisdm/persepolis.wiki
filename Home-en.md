@@ -6,7 +6,6 @@
  * [Debian based OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian-installation-instruction)
  * [Fedora](Fedora-Installer)
  * [OpenSuse](Open-suse-Installer)
- * [Gentoo](Gentoo-Installer)
  * [Nixos](Nixos-Installer)
  * [Other Linux distributions](other-linux-distributions)
 
