@@ -11,7 +11,6 @@
  * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction-fa)
  * [فدورا](Fedora-Installer-fa)
  * [اپن سوزه](Open-suse-Installer-fa)
-* [جنتو](Gentoo-Installer-fa)
 * [نیکس.او.اس](Nixos-Installer-fa)
  * [بقیه توزیع ها](other-linux-distributions-fa)
 
