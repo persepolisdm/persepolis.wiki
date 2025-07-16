@@ -8,7 +8,6 @@
  * [Fedora](Fedora-Installer)
  * [OpenSuse](Open-suse-Installer)
  * [Nixos](Nixos-Installer)
- * [Other Linux distributions](other-linux-distributions)
 
 ### BSD
  * [FreeBSD and GhostBSD](FreeBSD-Support)
