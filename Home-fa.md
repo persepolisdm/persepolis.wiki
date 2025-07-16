@@ -11,8 +11,7 @@
  * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction-fa)
  * [فدورا](Fedora-Installer-fa)
  * [اپن سوزه](Open-suse-Installer-fa)
-* [نیکس.او.اس](Nixos-Installer-fa)
- * [بقیه توزیع ها](other-linux-distributions-fa)
+ * [نیکس.او.اس](Nixos-Installer-fa)
 
 ### خانواده BSD
  * [راهنمای نصب بر روی FreeBSD](FreeBSD-Support)
