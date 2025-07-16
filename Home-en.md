@@ -1,7 +1,7 @@
  # English
 # Installation
 ## GNU/Linux
- * [Linux bundle for all distributions](Linux-bundle-en)
+ * [Persepolis Linux bundle is usable for all Linux distributions](Linux-bundle-en)
  * [Arch Linux](Arch-Linux-Installer)
  * [Ubuntu based OS(Ubuntu , Xubuntu , ubuntu , LinuxMint , ...)](Ubuntu-installation-instruction)
  * [Debian based OS(Debian , Raspbian , Deepin , KaliLinux , ... )](debian-installation-instruction)
