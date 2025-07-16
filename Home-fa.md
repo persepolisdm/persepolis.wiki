@@ -5,7 +5,7 @@
 # راهنمای نصب
 
 ## گنو/لینوکس
-
+ * [باندل لینوکس](Linux-bundle-fa)
  * [آرچ لینوکس](Arch-Linux-Installer-fa)
  * [اوبونتو و زیر مجموعه های اوبونتو (زوبونتو و کوبونتو و مینت و ...)](Ubuntu-installation-instruction-fa)
  * [دبیان و زیر مجموعه های دبیان (کالی و دیپین و ...)](debian-installation-instruction-fa)
