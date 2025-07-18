@@ -36,8 +36,14 @@ ffmpeg is used for playing notifications and It's just an optional dependency.
 
 #### Debian testing(trixie) and newer - Ubuntu 24.10 and newer
 ```
-sudo apt-get install python3-urllib3 python3-pyside6 libqt6svg6 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus breeze
-``` 
+sudo apt install python3-socks python3-urllib3 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus kde-style-breeze
+```   
+Install pyside6:  
+
+```
+sudo apt install pyside6*
+```
+
 #### Older version of Debian and ubuntu
 ```
      sudo apt-get install python3-urllib3 python3-pyqt5 libqt5svg5 qt5-qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
