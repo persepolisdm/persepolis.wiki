@@ -36,13 +36,9 @@ ffmpeg is used for playing notifications and It's just an optional dependency.
 
 #### Debian testing(trixie) and newer - Ubuntu 24.10 and newer
 ```
-sudo apt install python3-socks python3-urllib3 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus kde-style-breeze
+sudo apt-get install python3-socks python3-urllib3 python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus kde-style-breeze python3-pyside6.qtcore python3-pyside6.qtgui python3-pyside6.qtwidgets python3-pyside6.qtmultimedia python3-pyside6.qtsvg python3-pyside6.qtsvgwidgets
 ```   
-Unfortunately, unlike other popular Linux distributions, there is no specific package name for installing pyside6, and it must be installed in this way. Please note that this command is for the bash shell:  
 
-```
-sudo apt install python3-pyside6*
-```
 
 #### Older version of Debian and ubuntu
 ```
