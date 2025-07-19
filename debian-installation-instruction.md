@@ -1,5 +1,6 @@
-For debian based os (Debian , Raspbian , Deepin , KaliLinux , ... ) you can download deb file from (here)[https://github.com/persepolisdm/persepolis/releases] and install it yourself!
-or you can use our [launchpad repository](https://launchpad.net/~persepolis/+archive/ubuntu/ppa)! 
+For **Debian bookworm and older version of Debian**, You must use [Persepolis bundle](https://github.com/persepolisdm/persepolis/wiki/Linux-bundle-en) or you must install persepolis from [source](https://github.com/persepolisdm/persepolis/wiki/git-installation-instruction). 
+
+If you use **Debian trixie or newer version of Debian**, You can download .deb file from [release page](https://github.com/persepolisdm/persepolis/releases/) and install it yourself. you can also use our [launchpad repository](https://launchpad.net/~persepolis/+archive/ubuntu/ppa)! 
 fisrt step you must add persepolis launchpad ppa (repository) to your apt source file :
 
 ```
