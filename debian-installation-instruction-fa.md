@@ -1,6 +1,13 @@
 <div dir="rtl"> 
+اگر از دبین bookworm یا نسخه‌های قدیمی‌تر دبین استفاده می‌کنید، یا باید از باندل لینوکسی پرسپولیس استفاده کنید یا پرسپولیس را خودتان از سورس نصب کنید.
+<div dir="rtl">
+    <a href="https://github.com/persepolisdm/persepolis/wiki/Linux-bundle-fa">چگونه باندل لینوکسی پرسپولیس را نصب کنیم؟</a>
+</div>
+<div dir="rtl">
+    <a href="https://github.com/persepolisdm/persepolis/wiki/git-installation-instruction-fa">چگونه پرسپولیس را از سورس نصب کنیم؟</a>
+</div>
 
-برای نصب پرسپولیس روی دبین و دبین بیس ها مثل کالی و دیپین میتوانید فایل deb را از لینک زیر دانلود کنید و خودتان نصب کنید
+اگر از دبین trixie یا نسخه‌های جدید‌تر دبین استفاده می‌کنید، می‌توانید فایل .deb پرسپولیس را از صفحه انتشار دانلود کنید و خودتان نصب کنید.
 
 [لینک](http://github.com/persepolisdm/persepolis/releases)
 
