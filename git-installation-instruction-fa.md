@@ -57,7 +57,7 @@
 <div dir="ltr">
 
 ```
-sudo apt install python3-pyside6*
+sudo apt install python3-pyside6.qtcore python3-pyside6.qtgui python3-pyside6.qtwidgets python3-pyside6.qtmultimedia python3-pyside6.qtsvg python3-pyside6.qtsvgwidgets
 ```
 
 
