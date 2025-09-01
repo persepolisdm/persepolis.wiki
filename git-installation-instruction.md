@@ -8,6 +8,7 @@ any reason follow this instructions .
 You must have `python3-pysocks` , `python3-urllib3` , `python 3` , `pyqt5` or `pyside6` , `qt5-svg` or `qt6-svg` , `python3-requests` , `python3-setproctitle` , `meson` , `python3-psutil` , `ffmpeg` , `yt-dlp`, ‍‍‍‍‍`python3-dasbus‍`  installed.
 In some disributions you must install `python3-pyqt5.qtsvg`.
 If you use PyQt5 you must install `qt5-qtmultimedia` too.
+If you use PySide6 you must install `qt6-qtmultimedia` too.
 
 Persepolis can use Pyside6 or PyQt5. Pyside6 is newer. If Pyside6 is in your distro. repositories you can install `pyside6` and `qt6-svg`. 
 You can also install all python packages from pip.
@@ -27,7 +28,7 @@ ffmpeg is used for playing notifications and It's just an optional dependency.
 
 ### Installing Dependencies for Archlinux
 ```
-     sudo pacman -S python-pysocks python-urllib3 pyside6 qt6-svg python-requests python-setproctitle meson python-psutil yt-dlp ffmpeg python-dasbus breeze
+     sudo pacman -S python-pysocks python-urllib3 pyside6 qt6-svg python-requests python-setproctitle meson python-psutil yt-dlp ffmpeg python-dasbus qt6-qtmultimedia breeze
 ```
 
 ***
@@ -49,7 +50,7 @@ sudo apt-get install python3-socks python3-urllib3 python3-requests python3-setp
 
 ### Installing Dependencies for Fedora
 ```
-     sudo dnf install python3-pysocks python3-urllib3 python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus plasma-breeze
+     sudo dnf install python3-pysocks python3-urllib3 python3-pyside6 qt6-qtsvg python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-dasbus qt6-qtmultimedia plasma-breeze
 ```
 
 
