@@ -60,7 +60,7 @@
 <div dir="ltr">
 
 ```
-    sudo apt-get install python3-socks python3-urllib3 python3-pyqt5 libqt5svg5 qt5-qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
+    sudo apt-get install python3-socks python3-urllib3 python3-pyqt5 libqt5svg5 python3-pyqt5.qtmultimedia python3-requests python3-setproctitle meson ninja-build python3-psutil yt-dlp ffmpeg python3-pyqt5.qtsvg python3-dasbus
 ```
 
 ***
